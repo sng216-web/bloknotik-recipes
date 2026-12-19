@@ -97,8 +97,18 @@ test('new reviewed revisions retain publication date and slug, and stale retries
   } finally { fs.rmSync(root, { recursive: true, force: true }); }
 });
 
-test('no workflow imports arbitrary content directly into published source or calls the release command', () => {
-  const workflow = fs.readFileSync('.github/workflows/import-content.yml', 'utf8');
-  assert.doesNotMatch(workflow, /content:publish|release-content|prepareRelease|--auto|pull_request_target/);
-  assert.match(workflow, /ref: main/); assert.match(workflow, /GITHUB_EVENT_PATH/);
+test('the only deployment path requires trust and unchanged RSS', () => {
+  const dir = '.github/workflows';
+  const deploy = fs.readFileSync(dir+'/pages.yml', 'utf8');
+  assert.match(deploy, /needs: build/);
+  assert.doesNotMatch(deploy, /workflow_dispatch/);
+  assert.match(deploy, /git show "\$AUDITED_BASE:scripts\/verify-editorial-release\.mjs"/);
+  assert.ok(deploy.indexOf('--tree') >= 0 && deploy.indexOf('--tree') < deploy.indexOf('npm ci'));
+  assert.ok(deploy.indexOf('--rss') >= 0 && deploy.indexOf('--rss') < deploy.indexOf('upload-pages-artifact'));
+  for (const file of fs.readdirSync(dir)) {
+    const yaml = fs.readFileSync(dir+'/'+file, 'utf8');
+    assert.doesNotMatch(yaml, /content:publish|release-content|prepareRelease|--auto|pull_request_target|repository_dispatch|contents: write/);
+    if (file !== 'pages.yml') assert.doesNotMatch(yaml, /deploy-pages|upload-pages-artifact|pages: write/);
+  }
+  assert.equal(fs.existsSync(dir+'/import-content.yml'), false);
 });

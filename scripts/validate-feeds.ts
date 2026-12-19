@@ -3,13 +3,14 @@ import { XMLParser } from 'fast-xml-parser';
 import { SyntaxValidator } from 'fast-xml-validator';
 import { isPublished, type Recipe } from '../src/lib/recipe-schema.js';
 import { absoluteUrl } from '../src/lib/site-config.js';
+import { selectRssRecipes } from '../src/lib/rss-selection.js';
 import { sitemapXml } from '../src/lib/seo.js';
 
 const parser = new XMLParser({ ignoreAttributes: false, parseTagValue: false, trimValues: false });
 const list = <T>(value: T | T[] | undefined): T[] => value === undefined ? [] : Array.isArray(value) ? value : [value];
 
 /** Verify feed meaning as well as XML syntax; does not contact external services. */
-export function validateFeeds(rss: string, sitemap: string, recipes: Recipe[], now = new Date()) {
+export function validateFeeds(rss: string, sitemap: string, recipes: Recipe[], now = new Date(), rssHolds: unknown = []) {
   assert.equal(SyntaxValidator.validate(rss), true);
   assert.equal(SyntaxValidator.validate(sitemap), true);
   const document = parser.parse(rss);
@@ -21,9 +22,11 @@ export function validateFeeds(rss: string, sitemap: string, recipes: Recipe[], n
   assert.equal(channel['atom:link']['@_rel'], 'self');
   const items = list<Record<string, any>>(channel.item);
   const published = recipes.filter((recipe) => isPublished(recipe, now));
-  const expected = new Map(published.map((recipe) => [absoluteUrl(`recipes/${recipe.slug}/`), recipe]));
-  assert.equal(expected.size, published.length, 'Duplicate published permanent URL');
-  assert.equal(items.length, expected.size, 'RSS item count differs from published catalog');
+  const publishedByUrl = new Map(published.map((recipe) => [absoluteUrl(`recipes/${recipe.slug}/`), recipe]));
+  assert.equal(publishedByUrl.size, published.length, 'Duplicate published permanent URL');
+  const wanted = selectRssRecipes(published, rssHolds);
+  const expected = new Map(wanted.map((recipe) => [absoluteUrl(`recipes/${recipe.slug}/`), recipe]));
+  assert.equal(items.length, expected.size, 'RSS item count differs from eligible published recipes');
   const seen = new Set<string>();
   for (const item of items) {
     assert.equal(typeof item['link'], 'string');
@@ -46,7 +49,7 @@ export function validateFeeds(rss: string, sitemap: string, recipes: Recipe[], n
   assert.deepEqual(locations.map((entry) => entry['loc']).sort(), expectedLocations.map((entry) => entry['loc']).sort());
   assert.equal(new Set(locations.map((entry) => entry['loc'])).size, locations.length, 'Duplicate sitemap URL');
   for (const entry of locations) {
-    const recipe = expected.get(entry['loc']!);
+    const recipe = publishedByUrl.get(entry['loc']!);
     if (recipe) assert.equal(entry['lastmod'], recipe.dates.updated);
   }
   return { rssItems: items.length, sitemapUrls: locations.length };

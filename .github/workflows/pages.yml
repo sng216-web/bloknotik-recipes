@@ -3,7 +3,6 @@ name: Deploy static site to Pages
 on:
   push:
     branches: [main]
-  workflow_dispatch:
 
 permissions:
   contents: read
@@ -14,15 +13,29 @@ concurrency:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && !github.event.forced && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          node-version-file: .node-version
-          cache: npm
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Require independent editorial approval
+        env:
+          AUDITED_BASE: ${{ vars.BLOKNOTIK_AUDITED_BASE }}
+          AUDITOR_PUBLIC_KEY: ${{ vars.BLOKNOTIK_AUDITOR_PUBLIC_KEY }}
+          RSS_SHA256: ${{ vars.BLOKNOTIK_HELD_RSS_SHA256 }}
+          PREVIOUS: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          [[ "$AUDITED_BASE" =~ ^[0-9a-f]{40}$ && "$RSS_SHA256" =~ ^[0-9a-f]{64}$ ]]
+          git show "$AUDITED_BASE:scripts/verify-editorial-release.mjs" > "$RUNNER_TEMP/verify-editorial-release.mjs"
+          node "$RUNNER_TEMP/verify-editorial-release.mjs" --tree "$AUDITED_BASE" "$GITHUB_SHA" "$AUDITOR_PUBLIC_KEY" "$PREVIOUS"
       - run: npm ci --ignore-scripts
       - run: npm run check
         env:
@@ -32,19 +45,30 @@ jobs:
       # checked by the static artifact validator and the normal CI build.
       - run: npm run test:browser
         if: vars.SITE_URL == '' || vars.SITE_URL == 'https://sng216-web.github.io/bloknotik-recipes/'
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - name: Verify rendered article and image bytes
+        run: node "$RUNNER_TEMP/verify-editorial-release.mjs" --render -- "$GITHUB_SHA"
+      - name: Refuse any changes to RSS
+        env:
+          RSS_SHA256: ${{ vars.BLOKNOTIK_HELD_RSS_SHA256 }}
+        run: node "$RUNNER_TEMP/verify-editorial-release.mjs" --rss "$RSS_SHA256"
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
         with:
           path: dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Check current main before deploying the verified artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api repos/sng216-web/bloknotik-recipes/git/ref/heads/main --jq .object.sha)" = "$GITHUB_SHA"
       - name: Deploy
         id: deployment
-        uses: actions/deploy-pages@v5.0.1
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346

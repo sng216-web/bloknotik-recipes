@@ -7,6 +7,8 @@ import { SyntaxValidator } from 'fast-xml-validator';
 import { allRecipes, demoRecipes, publishedRecipes } from '../src/lib/catalog.js';
 import { SITE, absoluteUrl } from '../src/lib/site-config.js';
 import { validateRecipeAssets } from '../src/lib/import-content.js';
+import { selectRssRecipes } from '../src/lib/rss-selection.js';
+import rssHolds from '../src/lib/rss-holds.json';
 import { validateFeeds } from './validate-feeds.js';
 
 const root = path.resolve('dist');
@@ -60,7 +62,7 @@ for (const filename of htmlFiles) {
 }
 const feed = fs.readFileSync('dist/rss.xml', 'utf8');
 const sitemap = fs.readFileSync('dist/sitemap.xml', 'utf8');
-validateFeeds(feed, sitemap, allRecipes());
+validateFeeds(feed, sitemap, allRecipes(), new Date(), rssHolds);
 const robots = fs.readFileSync('dist/robots.txt', 'utf8');
 assert.match(robots, /^User-agent: \*/m);
 assert.ok(robots.includes(`Sitemap: ${absoluteUrl('sitemap.xml')}`));
@@ -68,7 +70,7 @@ assert.doesNotMatch(robots, /^Disallow:\s*\/\s*$/m);
 assert.equal(SyntaxValidator.validate(feed), true); assert.equal(SyntaxValidator.validate(sitemap), true);
 const channel = new XMLParser().parse(feed).rss.channel as { item?: unknown | unknown[] };
 const items = channel.item ? (Array.isArray(channel.item) ? channel.item : [channel.item]) : [];
-assert.equal(items.length, publishedRecipes().length);
+assert.equal(items.length, selectRssRecipes(publishedRecipes()).length);
 for (const entry of [...feed.matchAll(/<link>(.*?)<\/link>/g), ...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)]) {
   const url = new URL(entry[1]!);
   assert.equal(url.origin, SITE.origin);

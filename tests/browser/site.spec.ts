@@ -1,11 +1,14 @@
 import { test, expect } from '@playwright/test';
+import fs from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
 
 test('home is honest about publications, responsive, accessible and has working navigation', async ({ page }, testInfo) => {
   const errors: string[] = []; page.on('pageerror', (error) => errors.push(error.message));
   await page.goto('./');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Простые продукты');
-  await expect(page.getByRole('heading', { name: 'Первые рецепты ещё готовятся' })).toBeVisible();
+  const catalog = JSON.parse(fs.readFileSync('dist/search-index.json', 'utf8')) as { href: string }[];
+  if (catalog.length) await expect(page.locator('.recipe-grid a').first()).toBeVisible();
+  else await expect(page.getByRole('heading', { name: 'Первые рецепты ещё готовятся' })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   const violations = (await new AxeBuilder({ page }).analyze()).violations;
   expect(violations.map((item) => ({ id: item.id, targets: item.nodes.map((node) => node.target) }))).toEqual([]);
@@ -33,6 +36,7 @@ test('demo recipe cannot masquerade as a publication and works on narrow screens
 });
 
 test('search fetches only the publication index and explains an empty catalog', async ({ page }) => {
+  await page.route('**/search-index.json', route => route.fulfill({json: []}));
   await page.goto('search/');
   await expect(page.getByRole('status')).toContainText('Опубликованных рецептов пока нет');
   await page.getByLabel('Название или ингредиент').fill('овощи');
