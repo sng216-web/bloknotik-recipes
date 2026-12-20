@@ -1,0 +1,334 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-wickham-curried-sweet-potato-soup",
+  "revision": 2,
+  "slug": "sup-pyure-iz-batata",
+  "title": "Суп-пюре из батата с карри",
+  "description": "4–6 порций",
+  "introduction": "Сладковатый батат и пряное карри хорошо слышны даже в таком простом супе. Больше всего в этой паре мне нравится сам контраст.",
+  "ingredients": [
+    {
+      "name": "Чеснок",
+      "quantity": "2 зубчика"
+    },
+    {
+      "name": "Порошок карри",
+      "quantity": "0,5–1 ч. л."
+    },
+    {
+      "name": "Сливочное масло",
+      "quantity": "75 г"
+    },
+    {
+      "name": "Батат (или пастернак)",
+      "quantity": "500 г"
+    },
+    {
+      "name": "Вода",
+      "quantity": "1 чашка"
+    },
+    {
+      "name": "Овощная или другая бульонная приправа",
+      "quantity": "2 ч. л."
+    },
+    {
+      "name": "Молоко",
+      "quantity": "3 чашки"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Растопи масло в большой кастрюле. Добавь карри и чеснок. Масло полностью растаяло."
+    },
+    {
+      "text": "Очисти батат и нарежь ломтиками толщиной 1 см. Готовь в масле 1–2 минуты, не давая ломтикам подрумяниться. Ломтики не подрумянились."
+    },
+    {
+      "text": "Добавь воду и бульонную приправу. Накрой крышкой и готовь 10 минут, до мягкости. Время: 10 мин. Батат стал мягким."
+    },
+    {
+      "text": "Измельчи в пюре и разбавь молоком до желаемой густоты. Снова прогрей, не доводя до кипения. Подавай. Суп прогрелся, не закипев."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/23050222d8cf30d7a588494ebd42f6f656ca96d4851cd99848a7c204840a463e.webp",
+      "alt": "Иллюстрация супа-пюре из батата с названием рецепта",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Редакционная иллюстрация «Блокнотика»",
+      "rights": "owned",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/27e62cbbb03676006220184dc6218baeea619dcc16febab0766cc136b77961b5.webp",
+      "alt": "Иллюстрация супа-пюре из батата",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Редакционная иллюстрация «Блокнотика»",
+      "rights": "owned",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2026-12-19T23:35:55.906Z",
+    "updated": "2026-12-20T00:26:00.497Z",
+    "published": "2026-12-20T00:26:00.497Z"
+  },
+  "category": "soups",
+  "status": "published",
+  "demo": false,
+  "tags": [],
+  "sources": [
+    {
+      "title": "Перевод и адаптация: Curried Sweet Potato or Parsnip Soup, Wickham family recipes",
+      "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/entrees/curried-sweet-potato-or-parsnip-soup.md"
+    },
+    {
+      "title": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "Хранение остатков: USDA Food Safety and Inspection Service",
+      "url": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely"
+    }
+  ],
+  "approval": {
+    "reviewId": "cloud-357a691497f0b76ee0526406a662f7c253e7083d1b5f8d18b513fbb772d62656",
+    "revision": 2,
+    "reviewer": "Редакция Блокнотика",
+    "approvedAt": "2026-12-20T00:26:00.497Z",
+    "contentDigest": "a6c4f277d7518eff1e062beb6739b4ca7c5fc3dc9f7e4b02ea287dd8c4b4bfa0",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-wickham-curried-sweet-potato-soup",
+    "slug": "sup-pyure-iz-batata",
+    "revision": 2,
+    "createdAt": "2026-12-19T23:35:55.906Z",
+    "category": "soups",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-19T23:55:56.431Z",
+        "evidence": "Сверены исходный рецепт и правило хранения USDA FSIS. Предыдущая сверка: Private primary-source comparison SHA256 e68c09af029b4b84e11896117ad87a6c848a48c3ac31734114482d96b3b7904e. SHA256 825ec42bfbded5764a2f1165ea20c1b747285aa21de90153419f68cc25197034"
+      },
+      "sources": [
+        {
+          "id": "recipe",
+          "title": "Перевод и адаптация: Curried Sweet Potato or Parsnip Soup, Wickham family recipes",
+          "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/entrees/curried-sweet-potato-or-parsnip-soup.md",
+          "accessedAt": "2026-12-18T15:15:52Z"
+        },
+        {
+          "id": "license",
+          "title": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "accessedAt": "2026-12-18T15:15:52Z"
+        },
+        {
+          "id": "storage",
+          "title": "Хранение остатков: USDA Food Safety and Inspection Service",
+          "url": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely",
+          "accessedAt": "2026-12-19T23:55:56.431Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "i0",
+          "name": "Чеснок",
+          "amount": "2",
+          "unit": "зубчика",
+          "sourceIds": [
+            "recipe"
+          ]
+        },
+        {
+          "id": "i1",
+          "name": "Порошок карри",
+          "amount": "0,5–1",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "recipe"
+          ]
+        },
+        {
+          "id": "i2",
+          "name": "Сливочное масло",
+          "amount": "75",
+          "unit": "г",
+          "sourceIds": [
+            "recipe"
+          ]
+        },
+        {
+          "id": "i3",
+          "name": "Батат (или пастернак)",
+          "amount": "500",
+          "unit": "г",
+          "sourceIds": [
+            "recipe"
+          ]
+        },
+        {
+          "id": "i4",
+          "name": "Вода",
+          "amount": "1",
+          "unit": "чашка",
+          "sourceIds": [
+            "recipe"
+          ]
+        },
+        {
+          "id": "i5",
+          "name": "Овощная или другая бульонная приправа",
+          "amount": "2",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "recipe"
+          ]
+        },
+        {
+          "id": "i6",
+          "name": "Молоко",
+          "amount": "3",
+          "unit": "чашки",
+          "sourceIds": [
+            "recipe"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "s0",
+          "instruction": "Растопи масло в большой кастрюле. Добавь карри и чеснок.",
+          "sourceIds": [
+            "recipe"
+          ],
+          "doneness": {
+            "value": "Масло полностью растаяло.",
+            "sourceIds": [
+              "recipe"
+            ]
+          },
+          "safety": []
+        },
+        {
+          "id": "s1",
+          "instruction": "Очисти батат и нарежь ломтиками толщиной 1 см. Готовь в масле 1–2 минуты, не давая ломтикам подрумяниться.",
+          "sourceIds": [
+            "recipe"
+          ],
+          "doneness": {
+            "value": "Ломтики не подрумянились.",
+            "sourceIds": [
+              "recipe"
+            ]
+          },
+          "safety": []
+        },
+        {
+          "id": "s2",
+          "instruction": "Добавь воду и бульонную приправу. Накрой крышкой и готовь 10 минут, до мягкости.",
+          "sourceIds": [
+            "recipe"
+          ],
+          "durationMinutes": {
+            "value": 10,
+            "sourceIds": [
+              "recipe"
+            ]
+          },
+          "doneness": {
+            "value": "Батат стал мягким.",
+            "sourceIds": [
+              "recipe"
+            ]
+          },
+          "safety": []
+        },
+        {
+          "id": "s3",
+          "instruction": "Измельчи в пюре и разбавь молоком до желаемой густоты. Снова прогрей, не доводя до кипения. Подавай.",
+          "sourceIds": [
+            "recipe"
+          ],
+          "doneness": {
+            "value": "Суп прогрелся, не закипев.",
+            "sourceIds": [
+              "recipe"
+            ]
+          },
+          "safety": []
+        }
+      ],
+      "safety": [
+        {
+          "value": "Остатки разлей по неглубоким контейнерам и убери в холодильник как можно скорее, не позднее чем через 2 часа. Если вокруг жарче 32 °C, не оставляй суп на столе дольше часа.",
+          "sourceIds": [
+            "storage"
+          ]
+        }
+      ]
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Суп-пюре из батата с карри",
+      "seoTitle": "Суп-пюре из батата с карри",
+      "metaDescription": "4–6 порций",
+      "introduction": "Сладковатый батат и пряное карри хорошо слышны даже в таком простом супе. Больше всего в этой паре мне нравится сам контраст.",
+      "narrative": [
+        "По рецепту карри можно взять от половины до целой чайной ложки. Если хочется оставить на первом плане батат, начни с половины."
+      ],
+      "tips": [
+        "По исходному рецепту получается 4–6 порций. Полное время подготовки и приготовления авторы не указывают."
+      ],
+      "conclusion": "А если дома вместо батата пастернак, не откладывай суп. В исходном рецепте он вполне самостоятельный вариант.",
+      "zenTitle": "Суп-пюре из батата с карри",
+      "tags": []
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "23050222d8cf30d7a588494ebd42f6f656ca96d4851cd99848a7c204840a463e",
+        "kind": "cover",
+        "src": "/images/23050222d8cf30d7a588494ebd42f6f656ca96d4851cd99848a7c204840a463e.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Иллюстрация супа-пюре из батата с названием рецепта",
+        "rights": "owned",
+        "credit": "Редакционная иллюстрация «Блокнотика»",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "27e62cbbb03676006220184dc6218baeea619dcc16febab0766cc136b77961b5",
+        "kind": "clean",
+        "src": "/images/27e62cbbb03676006220184dc6218baeea619dcc16febab0766cc136b77961b5.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Иллюстрация супа-пюре из батата",
+        "rights": "owned",
+        "credit": "Редакционная иллюстрация «Блокнотика»",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {}
+}
