@@ -1,0 +1,402 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-urgent-656001359-crustless-quiche",
+  "revision": 8,
+  "slug": "kish-bez-osnovy-s-kartofelem-i-gribami",
+  "title": "Киш без основы с картошкой и грибами",
+  "description": "Домашний киш без отдельного коржа с варёным картофелем, грибами и сыром. Идея для ужина без лишней возни с тестом.",
+  "introduction": "После работы мне хочется вкусно поесть, а не заступать на вторую смену у плиты. Осталась варёная картошка? Не пропадать же добру. Предлагаю пустить её в киш с грибами и сыром без отдельного коржа.",
+  "ingredients": [
+    {
+      "name": "Крупная луковица",
+      "quantity": "1 шт."
+    },
+    {
+      "name": "Чеснок",
+      "quantity": "2 зубчика"
+    },
+    {
+      "name": "Сливочное масло",
+      "quantity": "1 ст. л."
+    },
+    {
+      "name": "Яйца",
+      "quantity": "3 шт."
+    },
+    {
+      "name": "Соль",
+      "quantity": "3/4 ч. л."
+    },
+    {
+      "name": "Молоко",
+      "quantity": "1 чашка"
+    },
+    {
+      "name": "Самоподнимающаяся мука",
+      "quantity": "1 чашка"
+    },
+    {
+      "name": "Заранее приготовленный картофель, нарезанный кубиками",
+      "quantity": "2 шт."
+    },
+    {
+      "name": "Грибы, нарезанные кубиками",
+      "quantity": "1 чашка"
+    },
+    {
+      "name": "Тёртый сыр",
+      "quantity": "1 чашка"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Готовь лук и чеснок в сливочном масле. Они должны стать мягкими."
+    },
+    {
+      "text": "Остуди смесь, добавь яйца, соль и молоко."
+    },
+    {
+      "text": "Перелей в большую миску, добавь муку и перемешай вилкой."
+    },
+    {
+      "text": "Добавь заранее приготовленный картофель, грибы и сыр."
+    },
+    {
+      "text": "Перелей смесь в хорошо смазанную форму диаметром 23 см. Выпекай 25–30 минут. Температура: 200 °C. Для блюд из яиц проверь термометром, чтобы центр достигал как минимум 71 °C. Если используешь оставшиеся после другого блюда продукты, готовый киш с ними прогрей до 74 °C."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/kish-bez-osnovy-s-kartofelem-i-gribami-56f84b9af4a1afa95113-cover.webp",
+      "alt": "Редакционная иллюстрация киша без основы с картофелем и грибами, с заголовком",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Редакционная иллюстрация — Блокнотик",
+      "rights": "owned",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/kish-bez-osnovy-s-kartofelem-i-gribami-56f84b9af4a1afa95113-clean.webp",
+      "alt": "Редакционная иллюстрация золотистого киша без основы с картофелем и грибами в керамической форме и кусочком на тарелке",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Редакционная иллюстрация — Блокнотик",
+      "rights": "owned",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2026-12-26T23:29:23.321Z",
+    "updated": "2026-12-27T03:10:23.000Z",
+    "published": "2026-12-27T03:10:23.000Z"
+  },
+  "category": "mains",
+  "status": "published",
+  "demo": false,
+  "tags": [
+    "киш",
+    "картофель",
+    "грибы",
+    "яйца",
+    "сыр"
+  ],
+  "sources": [
+    {
+      "title": "Crustless quiche, Wickham family recipes (CC BY 4.0, перевод и адаптация)",
+      "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/main-vegetarian/crustless-quiche.md"
+    },
+    {
+      "title": "FoodSafety.gov minimum internal temperatures",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+    },
+    {
+      "title": "FoodSafety.gov safe cooking and refrigeration",
+      "url": "https://www.foodsafety.gov/blog/warm-safely-slow-cooked-meal"
+    },
+    {
+      "title": "Лицензия Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "approval": {
+    "reviewId": "ai-independent-r8-9fc9e5cb97b73571876d9d05bfc48fa5670950ee5fb81832e363d320b2b580ad",
+    "revision": 8,
+    "reviewer": "Независимый ИИ-аудитор Блокнотика",
+    "approvedAt": "2026-12-27T03:10:23.000Z",
+    "contentDigest": "e73f2432cdcdf4605f04af7a1b0c19b799b665937d4f7b2f515295fe366ff5c6",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-urgent-656001359-crustless-quiche",
+    "slug": "kish-bez-osnovy-s-kartofelem-i-gribami",
+    "revision": 8,
+    "createdAt": "2026-12-26T23:29:23.321Z",
+    "category": "mains",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-26T23:47:07.972Z",
+        "evidence": "Source registrar checked pinned Wickham recipe blob c941d78fc63d884f303da2f2ccc78a696cd28083 with exact CC BY 4.0 README; 10 ingredients, 5 steps, oven 200 C range 25–30 min, cooked potatoes. Servings/preparation/total duration and unsupplied step doneness intentionally omitted. FoodSafety.gov egg dish and refrigerated leftovers guidance independently checked. No publication or independent QA pass. Revision 8: editorial deduplication retains source method and the recipe facts; attribution explicitly identifies translation/adaptation and links CC BY 4.0 license."
+      },
+      "sources": [
+        {
+          "id": "wickham-quiche",
+          "title": "Crustless quiche, Wickham family recipes (CC BY 4.0, перевод и адаптация)",
+          "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/main-vegetarian/crustless-quiche.md",
+          "accessedAt": "2026-12-26T23:29:23.321Z"
+        },
+        {
+          "id": "foodsafety-egg",
+          "title": "FoodSafety.gov minimum internal temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessedAt": "2026-12-26T23:29:23.321Z"
+        },
+        {
+          "id": "foodsafety-leftovers",
+          "title": "FoodSafety.gov safe cooking and refrigeration",
+          "url": "https://www.foodsafety.gov/blog/warm-safely-slow-cooked-meal",
+          "accessedAt": "2026-12-26T23:29:23.321Z"
+        },
+        {
+          "id": "cc-by-4-license",
+          "title": "Лицензия Creative Commons Attribution 4.0 (CC BY 4.0)",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "accessedAt": "2026-12-27T03:04:00.000Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "onion",
+          "name": "Крупная луковица",
+          "amount": "1",
+          "unit": "шт.",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        },
+        {
+          "id": "garlic",
+          "name": "Чеснок",
+          "amount": "2",
+          "unit": "зубчика",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        },
+        {
+          "id": "butter",
+          "name": "Сливочное масло",
+          "amount": "1",
+          "unit": "ст. л.",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        },
+        {
+          "id": "eggs",
+          "name": "Яйца",
+          "amount": "3",
+          "unit": "шт.",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        },
+        {
+          "id": "salt",
+          "name": "Соль",
+          "amount": "3/4",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        },
+        {
+          "id": "milk",
+          "name": "Молоко",
+          "amount": "1",
+          "unit": "чашка",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        },
+        {
+          "id": "flour",
+          "name": "Самоподнимающаяся мука",
+          "amount": "1",
+          "unit": "чашка",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        },
+        {
+          "id": "potato",
+          "name": "Заранее приготовленный картофель, нарезанный кубиками",
+          "amount": "2",
+          "unit": "шт.",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        },
+        {
+          "id": "mushroom",
+          "name": "Грибы, нарезанные кубиками",
+          "amount": "1",
+          "unit": "чашка",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        },
+        {
+          "id": "cheese",
+          "name": "Тёртый сыр",
+          "amount": "1",
+          "unit": "чашка",
+          "sourceIds": [
+            "wickham-quiche"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soften",
+          "instruction": "Готовь лук и чеснок в сливочном масле.",
+          "sourceIds": [
+            "wickham-quiche"
+          ],
+          "doneness": {
+            "value": "Они должны стать мягкими.",
+            "sourceIds": [
+              "wickham-quiche"
+            ]
+          },
+          "safety": []
+        },
+        {
+          "id": "cool-mix",
+          "instruction": "Остуди смесь, добавь яйца, соль и молоко.",
+          "sourceIds": [
+            "wickham-quiche"
+          ],
+          "safety": []
+        },
+        {
+          "id": "flour",
+          "instruction": "Перелей в большую миску, добавь муку и перемешай вилкой.",
+          "sourceIds": [
+            "wickham-quiche"
+          ],
+          "safety": []
+        },
+        {
+          "id": "fill",
+          "instruction": "Добавь заранее приготовленный картофель, грибы и сыр.",
+          "sourceIds": [
+            "wickham-quiche"
+          ],
+          "safety": []
+        },
+        {
+          "id": "bake",
+          "instruction": "Перелей смесь в хорошо смазанную форму диаметром 23 см. Выпекай 25–30 минут.",
+          "sourceIds": [
+            "wickham-quiche"
+          ],
+          "temperatureC": {
+            "value": 200,
+            "sourceIds": [
+              "wickham-quiche"
+            ]
+          },
+          "safety": [
+            {
+              "value": "Для блюд из яиц проверь термометром, чтобы центр достигал как минимум 71 °C.",
+              "sourceIds": [
+                "foodsafety-egg"
+              ]
+            },
+            {
+              "value": "Если используешь оставшиеся после другого блюда продукты, готовый киш с ними прогрей до 74 °C.",
+              "sourceIds": [
+                "foodsafety-egg"
+              ]
+            }
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "value": "Ранее приготовленный картофель используй только при надлежащем охлаждении и хранении. Скоропортящиеся остатки убирай в холодильник не позже двух часов (одного часа при температуре окружающей среды выше 32 °C).",
+          "sourceIds": [
+            "foodsafety-leftovers"
+          ]
+        }
+      ]
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Киш без основы с картошкой и грибами",
+      "seoTitle": "Киш без основы с картошкой и грибами",
+      "metaDescription": "Домашний киш без отдельного коржа с варёным картофелем, грибами и сыром. Идея для ужина без лишней возни с тестом.",
+      "introduction": "После работы мне хочется вкусно поесть, а не заступать на вторую смену у плиты. Осталась варёная картошка? Не пропадать же добру. Предлагаю пустить её в киш с грибами и сыром без отдельного коржа.",
+      "narrative": [
+        "Слово \"киш\" звучит так, будто сейчас придётся доставать скалку и посыпать мукой половину кухни. А вот и нет! Здесь отдельную основу готовить не нужно. Именно за такие рецепты я обеими руками.",
+        "Мягкая картошка, грибы и тёртый сыр в одной форме. Сыр подрумянится в духовке, а на кухне запахнет настоящим домашним ужином. Пока киш печётся, можно спокойно налить себе чаю."
+      ],
+      "tips": [
+        "При покупке муки посмотри на упаковку: в рецепте нужна именно самоподнимающаяся, а не обычная."
+      ],
+      "conclusion": "Вот тебе и новое блюдо из знакомых продуктов. А у тебя варёная картошка тоже иногда остаётся без работы? Твоя Наташка.",
+      "zenTitle": "Киш с картошкой и грибами без отдельной основы",
+      "tags": [
+        "киш",
+        "картофель",
+        "грибы",
+        "яйца",
+        "сыр"
+      ]
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "56f84b9af4a1afa95113-cover",
+        "kind": "cover",
+        "src": "/images/kish-bez-osnovy-s-kartofelem-i-gribami-56f84b9af4a1afa95113-cover.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Редакционная иллюстрация киша без основы с картофелем и грибами, с заголовком",
+        "rights": "owned",
+        "credit": "Редакционная иллюстрация — Блокнотик",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "56f84b9af4a1afa95113-clean",
+        "kind": "clean",
+        "src": "/images/kish-bez-osnovy-s-kartofelem-i-gribami-56f84b9af4a1afa95113-clean.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Редакционная иллюстрация золотистого киша без основы с картофелем и грибами в керамической форме и кусочком на тарелке",
+        "rights": "owned",
+        "credit": "Редакционная иллюстрация — Блокнотик",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {}
+}
