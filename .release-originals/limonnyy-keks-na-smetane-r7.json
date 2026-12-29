@@ -1,0 +1,379 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-urgent-656001359-sour-cream-lemon-cake",
+  "revision": 7,
+  "slug": "limonnyy-keks-na-smetane",
+  "title": "Лимонный кекс на сметане",
+  "description": "Домашний кекс в форме 21 см, выпечка при 160 °C около 40 минут",
+  "introduction": "Представляешь, я только что достала из духовки этот лимонный кекс, и кухня уже пропиталась таким свежим ароматом. В этот раз я взяла сметану и натуральный несладкий йогурт поровну. Можно обойтись и одной нежирной сметаной: по рецепту подходят оба варианта.",
+  "ingredients": [
+    {
+      "name": "Размягчённое сливочное масло",
+      "quantity": "185 г"
+    },
+    {
+      "name": "Сахар для теста",
+      "quantity": "1 1/2 чашки"
+    },
+    {
+      "name": "Крупные яйца, слегка взбитые",
+      "quantity": "4 шт."
+    },
+    {
+      "name": "Лимонная цедра",
+      "quantity": "3 ч. л."
+    },
+    {
+      "name": "Мука",
+      "quantity": "1 1/2 чашки"
+    },
+    {
+      "name": "Разрыхлитель",
+      "quantity": "1 1/2 ч. л."
+    },
+    {
+      "name": "Нежирная сметана либо смесь сметаны и натурального несладкого йогурта 1:1",
+      "quantity": "3/4 чашки"
+    },
+    {
+      "name": "Лимон (сок для глазури)",
+      "quantity": "1 шт."
+    },
+    {
+      "name": "Сахар для глазури",
+      "quantity": "3/4 чашки"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Взбей мягкое масло и сахар до лёгкой воздушной массы. Добавь яйца и лимонную цедру, хорошо перемешай."
+    },
+    {
+      "text": "Аккуратно введи просеянную муку и разрыхлитель, чередуя со сметаной. Перемешай до однородности."
+    },
+    {
+      "text": "Переложи в хорошо смазанную круглую разъёмную форму диаметром 21 см. Выпекай до готовности, примерно 40 минут. Температура: 160 °C. Время: 40 мин. Не пробуй сырое тесто с мукой и яйцами; выпекай до полной готовности."
+    },
+    {
+      "text": "Нагрей сок одного лимона с сахаром для глазури, пока сахар не растворится."
+    },
+    {
+      "text": "Оставь кекс в форме на несколько минут, затем полей глазурью. Полностью остуди и только потом вынь из формы."
+    },
+    {
+      "text": "По желанию подавай с йогуртом либо со взбитыми сливками и небольшим количеством лимонного масла."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/acb7a29e3300b33eb2f1ac2b7a56d9cfc2debfa230061a1ea23d9dc701feee58.webp",
+      "alt": "Фотореалистичное изображение лимонного кекса на сметане с заголовком",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/02ce335e47a607d59ef898daae8c1bd5f044eb74afdfcc256119fdf91d87620b.webp",
+      "alt": "Домашний золотистый лимонный кекс с лимонами и прозрачной глазурью, в разрезе",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2026-12-29T00:00:12.834Z",
+    "updated": "2026-12-29T23:53:30.320Z",
+    "published": "2026-12-29T22:18:11.957Z"
+  },
+  "category": "baking",
+  "status": "published",
+  "demo": false,
+  "tags": [
+    "кекс",
+    "десерт",
+    "новогодний стол"
+  ],
+  "sources": [
+    {
+      "title": "Sour Cream Lemon Cake, Wickham family recipes (CC BY 4.0, перевод и адаптация)",
+      "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/cakes/sour-cream-lemon-cake.md"
+    },
+    {
+      "title": "Creative Commons Attribution 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "FDA: Handling Flour Safely",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know"
+    }
+  ],
+  "approval": {
+    "reviewId": "owner-visual-c198d1af2a05b1d2262b71ef4e5715f7c209911a",
+    "revision": 7,
+    "reviewer": "Наталья и независимый визуальный аудитор Блокнотика",
+    "approvedAt": "2026-12-29T23:53:30.320Z",
+    "contentDigest": "06f177f88021f638d1b4f260e2dc5a9e694bf822495be141a75556c55f3cc970",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-urgent-656001359-sour-cream-lemon-cake",
+    "slug": "limonnyy-keks-na-smetane",
+    "revision": 7,
+    "createdAt": "2026-12-29T00:00:12.834Z",
+    "category": "baking",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-29T00:00:12.834Z",
+        "evidence": "Source registrar checked pinned Wickham Sour Cream Lemon Cake source SHA256 dbb88987bc83b25b247fa746e624204cd8405d600c767ab8dcd6ee89a9c44639 and CC BY 4.0 rights proof. Translation/adaptation preserves quantities, alternative dairy mixture, 21 cm round form, 160 °C and about 40 min to doneness; unsupplied servings/preparation/total duration omitted. FDA raw flour and eggs guidance checked separately. No independent audit or release approval."
+      },
+      "sources": [
+        {
+          "id": "wickham-lemon-cake",
+          "title": "Sour Cream Lemon Cake, Wickham family recipes (CC BY 4.0, перевод и адаптация)",
+          "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/cakes/sour-cream-lemon-cake.md",
+          "accessedAt": "2026-12-29T00:00:12.834Z"
+        },
+        {
+          "id": "cc-by-4",
+          "title": "Creative Commons Attribution 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "accessedAt": "2026-12-29T00:00:12.834Z"
+        },
+        {
+          "id": "fda-flour",
+          "title": "FDA: Handling Flour Safely",
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know",
+          "accessedAt": "2026-12-29T00:00:12.834Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "name": "Размягчённое сливочное масло",
+          "amount": "185",
+          "unit": "г",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ]
+        },
+        {
+          "id": "sugar",
+          "name": "Сахар для теста",
+          "amount": "1 1/2",
+          "unit": "чашки",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ]
+        },
+        {
+          "id": "eggs",
+          "name": "Крупные яйца, слегка взбитые",
+          "amount": "4",
+          "unit": "шт.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ]
+        },
+        {
+          "id": "zest",
+          "name": "Лимонная цедра",
+          "amount": "3",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ]
+        },
+        {
+          "id": "flour",
+          "name": "Мука",
+          "amount": "1 1/2",
+          "unit": "чашки",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ]
+        },
+        {
+          "id": "baking-powder",
+          "name": "Разрыхлитель",
+          "amount": "1 1/2",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ]
+        },
+        {
+          "id": "sour-cream",
+          "name": "Нежирная сметана либо смесь сметаны и натурального несладкого йогурта 1:1",
+          "amount": "3/4",
+          "unit": "чашки",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ]
+        },
+        {
+          "id": "glaze-lemon",
+          "name": "Лимон (сок для глазури)",
+          "amount": "1",
+          "unit": "шт.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ]
+        },
+        {
+          "id": "glaze-sugar",
+          "name": "Сахар для глазури",
+          "amount": "3/4",
+          "unit": "чашки",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "cream",
+          "instruction": "Взбей мягкое масло и сахар до лёгкой воздушной массы. Добавь яйца и лимонную цедру, хорошо перемешай.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ],
+          "safety": []
+        },
+        {
+          "id": "fold",
+          "instruction": "Аккуратно введи просеянную муку и разрыхлитель, чередуя со сметаной. Перемешай до однородности.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ],
+          "safety": []
+        },
+        {
+          "id": "bake",
+          "instruction": "Переложи в хорошо смазанную круглую разъёмную форму диаметром 21 см. Выпекай до готовности, примерно 40 минут.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ],
+          "temperatureC": {
+            "value": 160,
+            "sourceIds": [
+              "wickham-lemon-cake"
+            ]
+          },
+          "durationMinutes": {
+            "value": 40,
+            "sourceIds": [
+              "wickham-lemon-cake"
+            ]
+          },
+          "safety": [
+            {
+              "value": "Не пробуй сырое тесто с мукой и яйцами; выпекай до полной готовности.",
+              "sourceIds": [
+                "fda-flour"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glaze",
+          "instruction": "Нагрей сок одного лимона с сахаром для глазури, пока сахар не растворится.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ],
+          "safety": []
+        },
+        {
+          "id": "cool",
+          "instruction": "Оставь кекс в форме на несколько минут, затем полей глазурью. Полностью остуди и только потом вынь из формы.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ],
+          "safety": []
+        },
+        {
+          "id": "serve",
+          "instruction": "По желанию подавай с йогуртом либо со взбитыми сливками и небольшим количеством лимонного масла.",
+          "sourceIds": [
+            "wickham-lemon-cake"
+          ],
+          "safety": []
+        }
+      ],
+      "safety": [
+        {
+          "value": "Не ешь сырую муку или сырое тесто. После контакта с мукой и сырыми яйцами вымой руки, посуду и рабочую поверхность.",
+          "sourceIds": [
+            "fda-flour"
+          ]
+        }
+      ]
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Лимонный кекс на сметане",
+      "seoTitle": "Лимонный кекс на сметане",
+      "metaDescription": "Домашний кекс в форме 21 см, выпечка при 160 °C около 40 минут",
+      "introduction": "Представляешь, я только что достала из духовки этот лимонный кекс, и кухня уже пропиталась таким свежим ароматом. В этот раз я взяла сметану и натуральный несладкий йогурт поровну. Можно обойтись и одной нежирной сметаной: по рецепту подходят оба варианта.",
+      "narrative": [
+        "Сливочное масло с сахаром я взбивала до лёгкости, а потом аккуратно вмешала яйца, цедру и сухие ингредиенты, чередуя с кисломолочной смесью. Главное не перемешивать слишком усердно, чтобы тесто осталось нежным."
+      ],
+      "tips": [
+        "Для глазури нужно просто прогреть сок одного лимона с тремя четвертями стакана сахара до полного растворения."
+      ],
+      "conclusion": "Дай кексу несколько минут остыть в форме, потом полей глазурью. Вынь из формы, когда он полностью остынет. А там и чайник можно ставить!",
+      "zenTitle": "Лимонный кекс на сметане",
+      "tags": [
+        "кекс",
+        "десерт",
+        "новогодний стол"
+      ]
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "acb7a29e3300b33eb2f1ac2b7a56d9cfc2debfa230061a1ea23d9dc701feee58",
+        "kind": "cover",
+        "src": "/images/acb7a29e3300b33eb2f1ac2b7a56d9cfc2debfa230061a1ea23d9dc701feee58.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Фотореалистичное изображение лимонного кекса на сметане с заголовком",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "02ce335e47a607d59ef898daae8c1bd5f044eb74afdfcc256119fdf91d87620b",
+        "kind": "clean",
+        "src": "/images/02ce335e47a607d59ef898daae8c1bd5f044eb74afdfcc256119fdf91d87620b.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашний золотистый лимонный кекс с лимонами и прозрачной глазурью, в разрезе",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {}
+}

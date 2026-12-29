@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "id": "bloknotik-urgent-656001359-sour-cream-lemon-cake",
-  "revision": 7,
+  "revision": 8,
   "slug": "limonnyy-keks-na-smetane",
   "title": "Лимонный кекс на сметане",
   "description": "Домашний кекс в форме 21 см, выпечка при 160 °C около 40 минут",
@@ -88,7 +88,7 @@
   ],
   "dates": {
     "created": "2026-12-29T00:00:12.834Z",
-    "updated": "2026-12-29T23:53:30.320Z",
+    "updated": "2026-12-29T23:58:34.717Z",
     "published": "2026-12-29T22:18:11.957Z"
   },
   "category": "baking",
@@ -114,11 +114,11 @@
     }
   ],
   "approval": {
-    "reviewId": "owner-visual-c198d1af2a05b1d2262b71ef4e5715f7c209911a",
-    "revision": 7,
-    "reviewer": "Наталья и независимый визуальный аудитор Блокнотика",
-    "approvedAt": "2026-12-29T23:53:30.320Z",
-    "contentDigest": "06f177f88021f638d1b4f260e2dc5a9e694bf822495be141a75556c55f3cc970",
+    "reviewId": "owner-copy-082003883f39e712a06d5ba464701137d0ec3619",
+    "revision": 8,
+    "reviewer": "Наталья: точечная правка формулировки",
+    "approvedAt": "2026-12-29T23:58:34.717Z",
+    "contentDigest": "2bbd64ba9d68750a29aa8d4f8d346fb8760609b148340278cfed2b1640b41e90",
     "checks": {
       "completeness": true,
       "cookingLogic": true,
@@ -132,7 +132,7 @@
     "schemaVersion": "2.0.0",
     "articleId": "bloknotik-urgent-656001359-sour-cream-lemon-cake",
     "slug": "limonnyy-keks-na-smetane",
-    "revision": 7,
+    "revision": 8,
     "createdAt": "2026-12-29T00:00:12.834Z",
     "category": "baking",
     "demo": false,
@@ -317,7 +317,7 @@
       ],
       "safety": [
         {
-          "value": "Не ешь сырую муку или сырое тесто. После контакта с мукой и сырыми яйцами вымой руки, посуду и рабочую поверхность.",
+          "value": "Не ешь сырое тесто. После контакта с мукой и сырыми яйцами вымой руки, посуду и рабочую поверхность.",
           "sourceIds": [
             "fda-flour"
           ]

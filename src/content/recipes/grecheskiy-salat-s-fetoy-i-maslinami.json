@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "id": "bloknotik-urgent-656001359-greek-salad",
-  "revision": 5,
+  "revision": 6,
   "slug": "grecheskiy-salat-s-fetoy-i-maslinami",
   "title": "Греческий салат с фетой и маслинами",
   "description": "Салат без плиты: 15 минут подготовки, 4-6 порций",
@@ -84,29 +84,29 @@
   ],
   "images": [
     {
-      "src": "/images/58084052928799ae00b873cb32e9095ee6e7d56f8150a2702b58ed331dc5228e.webp",
-      "alt": "Редакционная иллюстрация греческого салата с фетой и маслинами, с заголовком",
+      "src": "/images/4504533c009f5b5bc210a3d8410cbf0cbf3a3f30769844ce7703c63fc7ef4f73.webp",
+      "alt": "Фотореалистичное изображение греческого салата с фетой и маслинами с заголовком",
       "width": 1920,
       "height": 1080,
       "kind": "cover",
-      "credit": "Редакционная иллюстрация «Блокнотика»",
-      "rights": "owned",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
       "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
     },
     {
-      "src": "/images/83e049c45c13518ec5c316ac1c24a66192b12332650db54cabd2c9e184abe629.webp",
-      "alt": "Редакционная иллюстрация салата с помидорами, огурцами, листовой зеленью, сладким перцем, луком, маслинами и раскрошенной фетой в керамической тарелке",
+      "src": "/images/02ee9236237ac08c6622380ee38a4c887937f22e18c73fd98cae8a9db32ad63d.webp",
+      "alt": "Домашний греческий салат с фетой, маслинами, помидорами, огурцами и листовой зеленью",
       "width": 1920,
       "height": 1080,
       "kind": "clean",
-      "credit": "Редакционная иллюстрация «Блокнотика»",
-      "rights": "owned",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
       "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
     }
   ],
   "dates": {
     "created": "2026-12-29T00:00:12.834Z",
-    "updated": "2026-12-29T22:26:42.755Z",
+    "updated": "2026-12-29T23:57:17.089Z",
     "published": "2026-12-29T22:26:42.755Z"
   },
   "category": "salads",
@@ -132,11 +132,11 @@
     }
   ],
   "approval": {
-    "reviewId": "local-b37c7d458bc4cda27f96c554c778eb98a9bca7ca",
-    "revision": 5,
-    "reviewer": "Независимый аудитор Блокнотика",
-    "approvedAt": "2026-12-29T22:26:42.755Z",
-    "contentDigest": "6be6602ccd574789c636bc747e97b980ea41b8cf6191ba67aaa66b7827a62b1b",
+    "reviewId": "owner-visual-85c4ad18e1e1879894cf1c25bc96a6432c0759ff",
+    "revision": 6,
+    "reviewer": "Наталья и независимый визуальный аудитор Блокнотика",
+    "approvedAt": "2026-12-29T23:57:17.089Z",
+    "contentDigest": "6c6307ae0667dd92b229970a9e79b518f334bbe59b0ee08e4891f27ca03fe978",
     "checks": {
       "completeness": true,
       "cookingLogic": true,
@@ -150,7 +150,7 @@
     "schemaVersion": "2.0.0",
     "articleId": "bloknotik-urgent-656001359-greek-salad",
     "slug": "grecheskiy-salat-s-fetoy-i-maslinami",
-    "revision": 5,
+    "revision": 6,
     "createdAt": "2026-12-29T00:00:12.834Z",
     "category": "salads",
     "demo": false,
@@ -390,29 +390,29 @@
     "media": [
       {
         "schemaVersion": "2.0.0",
-        "id": "58084052928799ae00b873cb32e9095ee6e7d56f8150a2702b58ed331dc5228e",
+        "id": "4504533c009f5b5bc210a3d8410cbf0cbf3a3f30769844ce7703c63fc7ef4f73",
         "kind": "cover",
-        "src": "/images/58084052928799ae00b873cb32e9095ee6e7d56f8150a2702b58ed331dc5228e.webp",
+        "src": "/images/4504533c009f5b5bc210a3d8410cbf0cbf3a3f30769844ce7703c63fc7ef4f73.webp",
         "mimeType": "image/webp",
         "width": 1920,
         "height": 1080,
-        "alt": "Редакционная иллюстрация греческого салата с фетой и маслинами, с заголовком",
-        "rights": "owned",
-        "credit": "Редакционная иллюстрация «Блокнотика»",
+        "alt": "Фотореалистичное изображение греческого салата с фетой и маслинами с заголовком",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
         "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
         "hasTextOverlay": true
       },
       {
         "schemaVersion": "2.0.0",
-        "id": "83e049c45c13518ec5c316ac1c24a66192b12332650db54cabd2c9e184abe629",
+        "id": "02ee9236237ac08c6622380ee38a4c887937f22e18c73fd98cae8a9db32ad63d",
         "kind": "clean",
-        "src": "/images/83e049c45c13518ec5c316ac1c24a66192b12332650db54cabd2c9e184abe629.webp",
+        "src": "/images/02ee9236237ac08c6622380ee38a4c887937f22e18c73fd98cae8a9db32ad63d.webp",
         "mimeType": "image/webp",
         "width": 1920,
         "height": 1080,
-        "alt": "Редакционная иллюстрация салата с помидорами, огурцами, листовой зеленью, сладким перцем, луком, маслинами и раскрошенной фетой в керамической тарелке",
-        "rights": "owned",
-        "credit": "Редакционная иллюстрация «Блокнотика»",
+        "alt": "Домашний греческий салат с фетой, маслинами, помидорами, огурцами и листовой зеленью",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
         "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
         "hasTextOverlay": false
       }
