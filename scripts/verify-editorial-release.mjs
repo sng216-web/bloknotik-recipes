@@ -10,6 +10,7 @@ const legacyReceiptPath = '.release/sup-pyure-iz-batata.json';
 const legacyReceiptSha256 = 'd29c7a2cf8c353f2f9bf4922590b8d89c3a6ac119d60b2d641b77f87474ddfef';
 const correctionDir = '.release-media-corrections/';
 const archiveDir = '.release-originals/';
+const copyDir = '.release-copy-corrections/';
 const correctionSlugs = new Set(['limonnyy-keks-na-smetane','grecheskiy-salat-s-fetoy-i-maslinami']);
 const legacyPublicKey64 = 'MCowBQYDK2VwAyEA/jpDIjxVsfRuefgKH3aKrdth0D++SkEPSFaSt9ny2EI=';
 const digest = /^[a-f0-9]{64}$/;
@@ -64,7 +65,7 @@ export function checkRelease({ cwd, base, current, key64, previous }) {
   if (!rev.test(previous ?? '')) die('Previous published history is unknown');
   git(cwd, 'merge-base', '--is-ancestor', previous, current);
   for (const [file, entry] of tree(cwd, previous)) {
-    if ((file.startsWith('.release/') || file.startsWith(correctionDir) || file.startsWith(archiveDir)) && !before.has(file) && !same(entry, after.get(file))) die('Prior release receipt is immutable');
+    if ((file.startsWith('.release/') || file.startsWith(correctionDir) || file.startsWith(archiveDir) || file.startsWith(copyDir)) && !before.has(file) && !same(entry, after.get(file))) die('Prior release receipt is immutable');
   }
   for (const [file, entry] of before) {
     if (file.startsWith('.release/') && file !== '.release/.gitkeep' && file !== legacyReceiptPath) die('Baseline must not absorb new approvals');
@@ -134,7 +135,9 @@ export function checkRelease({ cwd, base, current, key64, previous }) {
           !verify(null,signedBytes(c),key,Buffer.from(receipt2.signature,'hex'))) die('Untrusted independent media correction');
       if(digests.has(c.contentDigest)) die('Duplicate correction digest');
       digests.add(c.contentDigest);
-      const revised=JSON.parse(requireBlob(cwd,after,articlePath,c.articleSha256).toString('utf8'));
+      const copyPath=copyDir+a.slug+'.json', revisionArchive=archiveDir+a.slug+'-r'+c.revision+'.json', hasCopy=after.has(copyPath);
+      if(hasCopy && a.slug!=='limonnyy-keks-na-smetane') die('Copy correction outside explicit owner scope');
+      const revised=JSON.parse(requireBlob(cwd,after,hasCopy?revisionArchive:articlePath,c.articleSha256).toString('utf8'));
       const immutable=(r)=>{
         const {revision,approval,images,dates,editorial,...rest}=r;
         const {updated,...fixedDates}=dates;
@@ -160,6 +163,36 @@ export function checkRelease({ cwd, base, current, key64, previous }) {
       if(topRef.size!==2||editorialRef.size!==2||[...newImages].some(p=>!topRef.has(p)||!editorialRef.has(p))||
          revised.images.filter(im=>im.kind==='cover').length!==1||revised.images.filter(im=>im.kind==='clean').length!==1||
          revised.editorial.media.some(im=>im.rights!=='generated'||im.hasTextOverlay!==(im.kind==='cover'))) die('Corrected image references differ');
+      if(hasCopy){
+        const copyEntry=after.get(copyPath);
+        if(copyEntry.mode!=='100644') die('Invalid copy correction mode');
+        const copyRaw=blob(cwd,copyEntry);
+        if(copyRaw.length>10*1024) die('Oversized copy correction');
+        const receipt3=JSON.parse(copyRaw.toString('utf8')),v=receipt3.approval;
+        if(!keys(receipt3,'approval,signature') || !/^[a-f0-9]{128}$/.test(receipt3.signature??'') ||
+           !keys(v,'articleId,articleSha256,contentDigest,images,previousArticleSha256,previousReceiptSha256,repo,reviewEvidenceSha256,reviewKind,revision,slug,type,verdict') ||
+           v.type!=='bloknotik/website-copy-correction/1' || v.repo!==repo || v.verdict!=='APPROVED' ||
+           v.articleId!==c.articleId || v.slug!==c.slug || v.revision!==c.revision+1 ||
+           v.previousReceiptSha256!==sha(raw) || v.previousArticleSha256!==c.articleSha256 ||
+           !digest.test(v.contentDigest??'') || !digest.test(v.articleSha256??'') || !digest.test(v.reviewEvidenceSha256??'') ||
+           v.reviewKind!=='owner_copy_correction' || canonical(v.images)!==canonical(c.images) ||
+           !verify(null,signedBytes(v),key,Buffer.from(receipt3.signature,'hex'))) die('Untrusted copy correction');
+        if(digests.has(v.contentDigest))die('Duplicate copy correction digest');digests.add(v.contentDigest);
+        const finalRecipe=JSON.parse(requireBlob(cwd,after,articlePath,v.articleSha256).toString('utf8'));
+        const allowedCopy=structuredClone(revised);
+        const beforeText='Не ешь сырую муку или сырое тесто. После контакта с мукой и сырыми яйцами вымой руки, посуду и рабочую поверхность.';
+        const afterText='Не ешь сырое тесто. После контакта с мукой и сырыми яйцами вымой руки, посуду и рабочую поверхность.';
+        const safety=allowedCopy.editorial.facts.safety.filter(item=>item.value===beforeText);
+        if(safety.length!==1)die('Expected exact safety wording missing');
+        safety[0].value=afterText;
+        const copyComparable=r=>{const {revision,approval,dates,editorial,...rest}=r;const {updated,...fixedDates}=dates;const {revision:editorialRevision,...fixedEditorial}=editorial;return {...rest,dates:fixedDates,editorial:fixedEditorial,checks:approval?.checks}};
+        if(finalRecipe.revision!==v.revision||finalRecipe.editorial?.revision!==v.revision||finalRecipe.approval?.revision!==v.revision||
+           finalRecipe.status!=='published'||finalRecipe.demo!==false||sha(signedBytes(finalRecipe.editorial))!==v.contentDigest||
+           !Number.isFinite(Date.parse(finalRecipe.dates.updated))||Date.parse(finalRecipe.dates.updated)<Date.parse(revised.dates.updated)||
+           Date.parse(finalRecipe.approval.approvedAt)>Date.parse(finalRecipe.dates.updated)||
+           canonical(copyComparable(allowedCopy))!==canonical(copyComparable(finalRecipe)))die('Copy correction changed content outside owner-approved wording');
+        allowed.add(revisionArchive);allowed.add(copyPath);
+      }
       allowed.add(archivePath);allowed.add(correctionPath);
     }
     allowed.add(file); allowed.add(articlePath);
@@ -189,6 +222,7 @@ function checkReleaseRendered(cwd, commit) {
     let { approval } = JSON.parse(blob(cwd, entry).toString('utf8'));
     const correction=tracked.get(correctionDir+approval.slug+'.json');
     if(correction) approval=JSON.parse(blob(cwd,correction).toString('utf8')).approval;
+    const copy=tracked.get(copyDir+approval.slug+'.json');if(copy) approval=JSON.parse(blob(cwd,copy).toString('utf8')).approval;
     const recipe = JSON.parse(requireBlob(cwd, tracked, 'src/content/recipes/' + approval.slug + '.json', approval.articleSha256));
     const html = readFileSync('dist/recipes/' + approval.slug + '/index.html', 'utf8');
     const schemas = Array.from(html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs), m => JSON.parse(m[1]));
