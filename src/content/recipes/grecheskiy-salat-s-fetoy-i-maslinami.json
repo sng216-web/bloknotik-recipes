@@ -1,0 +1,427 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-urgent-656001359-greek-salad",
+  "revision": 5,
+  "slug": "grecheskiy-salat-s-fetoy-i-maslinami",
+  "title": "Греческий салат с фетой и маслинами",
+  "description": "Салат без плиты: 15 минут подготовки, 4-6 порций",
+  "introduction": "Собираю салат после работы. Хочется чего-нибудь вкусного, а стоять у плиты сегодня неохота. Тут и Наташке праздник!",
+  "ingredients": [
+    {
+      "name": "Листовой салат разных сортов, нарезанный или порванный",
+      "quantity": "2 чашки"
+    },
+    {
+      "name": "Помидоры, дольками или ломтиками",
+      "quantity": "4 шт."
+    },
+    {
+      "name": "Огурец без семян, ломтиками",
+      "quantity": "1 шт."
+    },
+    {
+      "name": "Сладкий перец без семян, ломтиками",
+      "quantity": "1 шт."
+    },
+    {
+      "name": "Небольшая луковица, ломтиками",
+      "quantity": "1 шт."
+    },
+    {
+      "name": "Чёрные маслины без косточек, крупно нарезанные (лучше из рассола)",
+      "quantity": "1/2 чашки"
+    },
+    {
+      "name": "Фета, раскрошенная",
+      "quantity": "3/5 чашки"
+    },
+    {
+      "name": "Оливковое масло",
+      "quantity": "6 ст. л."
+    },
+    {
+      "name": "Красный винный уксус",
+      "quantity": "1 ч. л."
+    },
+    {
+      "name": "Свежий чеснок, измельчённый",
+      "quantity": "1/2 ч. л."
+    },
+    {
+      "name": "Орегано",
+      "quantity": "1/2 ч. л."
+    },
+    {
+      "name": "Укроп",
+      "quantity": "1/2 ч. л."
+    },
+    {
+      "name": "Петрушка, измельчённая",
+      "quantity": "1/4 чашки"
+    },
+    {
+      "name": "Соль и свежемолотый чёрный перец",
+      "quantity": "по вкусу"
+    },
+    {
+      "name": "Свежий лимонный сок",
+      "quantity": "2 ст. л."
+    }
+  ],
+  "steps": [
+    {
+      "text": "Сложи в миску салат, помидоры, огурец, лук, сладкий перец и маслины."
+    },
+    {
+      "text": "В отдельной маленькой миске взбей масло, уксус, чеснок, орегано, укроп, петрушку, соль, перец и лимонный сок."
+    },
+    {
+      "text": "Полей заправкой овощи."
+    },
+    {
+      "text": "Посыпь раскрошенной фетой и подавай."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/58084052928799ae00b873cb32e9095ee6e7d56f8150a2702b58ed331dc5228e.webp",
+      "alt": "Редакционная иллюстрация греческого салата с фетой и маслинами, с заголовком",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Редакционная иллюстрация «Блокнотика»",
+      "rights": "owned",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/83e049c45c13518ec5c316ac1c24a66192b12332650db54cabd2c9e184abe629.webp",
+      "alt": "Редакционная иллюстрация салата с помидорами, огурцами, листовой зеленью, сладким перцем, луком, маслинами и раскрошенной фетой в керамической тарелке",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Редакционная иллюстрация «Блокнотика»",
+      "rights": "owned",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2026-12-29T00:00:12.834Z",
+    "updated": "2026-12-29T22:26:42.755Z",
+    "published": "2026-12-29T22:26:42.755Z"
+  },
+  "category": "salads",
+  "status": "published",
+  "demo": false,
+  "tags": [
+    "салат",
+    "закуска",
+    "новогодний стол"
+  ],
+  "sources": [
+    {
+      "title": "Greek Salad — joel-maxuel, Based Cooking (public domain / Unlicense; перевод и адаптация)",
+      "url": "https://github.com/LukeSmithxyz/based.cooking/blob/a3eca801de59267d54e982a7f7a0e8e043a5532e/content/greek-salad.md"
+    },
+    {
+      "title": "Unlicense",
+      "url": "https://unlicense.org/"
+    },
+    {
+      "title": "FDA: Selecting and Serving Produce Safely",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+    }
+  ],
+  "approval": {
+    "reviewId": "local-b37c7d458bc4cda27f96c554c778eb98a9bca7ca",
+    "revision": 5,
+    "reviewer": "Независимый аудитор Блокнотика",
+    "approvedAt": "2026-12-29T22:26:42.755Z",
+    "contentDigest": "6be6602ccd574789c636bc747e97b980ea41b8cf6191ba67aaa66b7827a62b1b",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-urgent-656001359-greek-salad",
+    "slug": "grecheskiy-salat-s-fetoy-i-maslinami",
+    "revision": 5,
+    "createdAt": "2026-12-29T00:00:12.834Z",
+    "category": "salads",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-29T00:00:12.834Z",
+        "evidence": "Source registrar checked pinned Based Cooking Greek Salad source SHA256 fff0eff27772db73b3e03f252c09b9eba3467b5abcb5218922c64b69fb2bf850 and Unlicense rights proof. Translation/adaptation preserves ingredients, preparation 15 min and 4–6 portions. Portion range retained in evidence because structured serving field accepts only a single integer, not a range. FDA produce cleaning and refrigeration guidance checked separately. No independent audit or release approval."
+      },
+      "sources": [
+        {
+          "id": "based-greek-salad",
+          "title": "Greek Salad — joel-maxuel, Based Cooking (public domain / Unlicense; перевод и адаптация)",
+          "url": "https://github.com/LukeSmithxyz/based.cooking/blob/a3eca801de59267d54e982a7f7a0e8e043a5532e/content/greek-salad.md",
+          "accessedAt": "2026-12-29T00:00:12.834Z"
+        },
+        {
+          "id": "unlicense",
+          "title": "Unlicense",
+          "url": "https://unlicense.org/",
+          "accessedAt": "2026-12-29T00:00:12.834Z"
+        },
+        {
+          "id": "fda-produce",
+          "title": "FDA: Selecting and Serving Produce Safely",
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+          "accessedAt": "2026-12-29T00:00:12.834Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "lettuce",
+          "name": "Листовой салат разных сортов, нарезанный или порванный",
+          "amount": "2",
+          "unit": "чашки",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "tomatoes",
+          "name": "Помидоры, дольками или ломтиками",
+          "amount": "4",
+          "unit": "шт.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "cucumber",
+          "name": "Огурец без семян, ломтиками",
+          "amount": "1",
+          "unit": "шт.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "pepper",
+          "name": "Сладкий перец без семян, ломтиками",
+          "amount": "1",
+          "unit": "шт.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "onion",
+          "name": "Небольшая луковица, ломтиками",
+          "amount": "1",
+          "unit": "шт.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "olives",
+          "name": "Чёрные маслины без косточек, крупно нарезанные (лучше из рассола)",
+          "amount": "1/2",
+          "unit": "чашки",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "feta",
+          "name": "Фета, раскрошенная",
+          "amount": "3/5",
+          "unit": "чашки",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "oil",
+          "name": "Оливковое масло",
+          "amount": "6",
+          "unit": "ст. л.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "vinegar",
+          "name": "Красный винный уксус",
+          "amount": "1",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "garlic",
+          "name": "Свежий чеснок, измельчённый",
+          "amount": "1/2",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "oregano",
+          "name": "Орегано",
+          "amount": "1/2",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "dill",
+          "name": "Укроп",
+          "amount": "1/2",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "parsley",
+          "name": "Петрушка, измельчённая",
+          "amount": "1/4",
+          "unit": "чашки",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "salt-pepper",
+          "name": "Соль и свежемолотый чёрный перец",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        },
+        {
+          "id": "lemon-juice",
+          "name": "Свежий лимонный сок",
+          "amount": "2",
+          "unit": "ст. л.",
+          "sourceIds": [
+            "based-greek-salad"
+          ]
+        }
+      ],
+      "prepMinutes": {
+        "value": 15,
+        "sourceIds": [
+          "based-greek-salad"
+        ]
+      },
+      "steps": [
+        {
+          "id": "vegetables",
+          "instruction": "Сложи в миску салат, помидоры, огурец, лук, сладкий перец и маслины.",
+          "sourceIds": [
+            "based-greek-salad"
+          ],
+          "safety": []
+        },
+        {
+          "id": "dressing",
+          "instruction": "В отдельной маленькой миске взбей масло, уксус, чеснок, орегано, укроп, петрушку, соль, перец и лимонный сок.",
+          "sourceIds": [
+            "based-greek-salad"
+          ],
+          "safety": []
+        },
+        {
+          "id": "dress",
+          "instruction": "Полей заправкой овощи.",
+          "sourceIds": [
+            "based-greek-salad"
+          ],
+          "safety": []
+        },
+        {
+          "id": "feta",
+          "instruction": "Посыпь раскрошенной фетой и подавай.",
+          "sourceIds": [
+            "based-greek-salad"
+          ],
+          "safety": []
+        }
+      ],
+      "safety": [
+        {
+          "value": "Перед нарезкой тщательно промой свежие овощи и зелень под проточной водой. Используй чистую посуду и держи скоропортящиеся продукты в холодильнике.",
+          "sourceIds": [
+            "fda-produce"
+          ]
+        }
+      ]
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Греческий салат с фетой и маслинами",
+      "seoTitle": "Греческий салат с фетой и маслинами",
+      "metaDescription": "Салат без плиты: 15 минут подготовки, 4-6 порций",
+      "introduction": "Собираю салат после работы. Хочется чего-нибудь вкусного, а стоять у плиты сегодня неохота. Тут и Наташке праздник!",
+      "narrative": [
+        "Пока на кухне звонит телефон, я нарезаю овощи, складываю всё в миску и отдельно смешиваю заправку. С фетой и маслинами получается тот самый салат, за которым так и тянется вилка."
+      ],
+      "tips": [
+        "Смешай заправку отдельно, полей ею салат и только потом посыпь раскрошенной фетой."
+      ],
+      "conclusion": "Вот и всё, можно к столу. И вкусно, и гора кастрюль не ждёт в раковине!",
+      "zenTitle": "Греческий салат с фетой и маслинами",
+      "tags": [
+        "салат",
+        "закуска",
+        "новогодний стол"
+      ]
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "58084052928799ae00b873cb32e9095ee6e7d56f8150a2702b58ed331dc5228e",
+        "kind": "cover",
+        "src": "/images/58084052928799ae00b873cb32e9095ee6e7d56f8150a2702b58ed331dc5228e.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Редакционная иллюстрация греческого салата с фетой и маслинами, с заголовком",
+        "rights": "owned",
+        "credit": "Редакционная иллюстрация «Блокнотика»",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "83e049c45c13518ec5c316ac1c24a66192b12332650db54cabd2c9e184abe629",
+        "kind": "clean",
+        "src": "/images/83e049c45c13518ec5c316ac1c24a66192b12332650db54cabd2c9e184abe629.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Редакционная иллюстрация салата с помидорами, огурцами, листовой зеленью, сладким перцем, луком, маслинами и раскрошенной фетой в керамической тарелке",
+        "rights": "owned",
+        "credit": "Редакционная иллюстрация «Блокнотика»",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {
+    "prepMinutes": {
+      "value": 15,
+      "confirmed": true
+    }
+  }
+}
