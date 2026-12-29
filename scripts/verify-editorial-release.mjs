@@ -8,6 +8,9 @@ const repo = 'sng216-web/bloknotik-recipes';
 // The current repository variable authorizes only approvals added after this migration.
 const legacyReceiptPath = '.release/sup-pyure-iz-batata.json';
 const legacyReceiptSha256 = 'd29c7a2cf8c353f2f9bf4922590b8d89c3a6ac119d60b2d641b77f87474ddfef';
+const correctionDir = '.release-media-corrections/';
+const archiveDir = '.release-originals/';
+const correctionSlugs = new Set(['limonnyy-keks-na-smetane','grecheskiy-salat-s-fetoy-i-maslinami']);
 const legacyPublicKey64 = 'MCowBQYDK2VwAyEA/jpDIjxVsfRuefgKH3aKrdth0D++SkEPSFaSt9ny2EI=';
 const digest = /^[a-f0-9]{64}$/;
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -61,7 +64,7 @@ export function checkRelease({ cwd, base, current, key64, previous }) {
   if (!rev.test(previous ?? '')) die('Previous published history is unknown');
   git(cwd, 'merge-base', '--is-ancestor', previous, current);
   for (const [file, entry] of tree(cwd, previous)) {
-    if (file.startsWith('.release/') && !before.has(file) && !same(entry, after.get(file))) die('Prior release receipt is immutable');
+    if ((file.startsWith('.release/') || file.startsWith(correctionDir) || file.startsWith(archiveDir)) && !before.has(file) && !same(entry, after.get(file))) die('Prior release receipt is immutable');
   }
   for (const [file, entry] of before) {
     if (file.startsWith('.release/') && file !== '.release/.gitkeep' && file !== legacyReceiptPath) die('Baseline must not absorb new approvals');
@@ -95,7 +98,10 @@ export function checkRelease({ cwd, base, current, key64, previous }) {
     ids.add(a.articleId); digests.add(a.contentDigest);
     const articlePath = 'src/content/recipes/' + a.slug + '.json';
     if (historical ? !same(before.get(articlePath), after.get(articlePath)) : before.has(articlePath)) die('Baseline article scope differs');
-    const source = JSON.parse(requireBlob(cwd, after, articlePath, a.articleSha256).toString('utf8'));
+    const correctionPath = correctionDir+a.slug+'.json', archivePath=archiveDir+a.slug+'.json';
+    const amended = after.has(correctionPath);
+    if (amended && (historical || !correctionSlugs.has(a.slug))) die('Media correction is outside explicit scope');
+    const source = JSON.parse(requireBlob(cwd, after, amended?archivePath:articlePath, a.articleSha256).toString('utf8'));
     if (source.id !== a.articleId || source.revision !== a.revision || source.slug !== a.slug || source.status !== 'published' ||
         source.demo !== false || !Array.isArray(source.images) || source.images.length !== 2 ||
         source.editorial?.articleId !== a.articleId || source.editorial?.slug !== a.slug || source.editorial?.revision !== a.revision ||
@@ -111,6 +117,51 @@ export function checkRelease({ cwd, base, current, key64, previous }) {
     }
     const referenced = new Set(source.images.map(im => typeof im.src === 'string' ? 'public' + im.src : ''));
     if (referenced.size !== 2 || [...referenced].some(p => !approvedImages.has(p))) die('Article image references differ');
+    if (amended) {
+      const correctionEntry = after.get(correctionPath);
+      if (correctionEntry.mode !== '100644') die('Invalid media correction mode');
+      const raw = blob(cwd, correctionEntry);
+      if (raw.length>10*1024) die('Oversized media correction receipt');
+      const receipt2=JSON.parse(raw.toString('utf8')), c=receipt2.approval;
+      if (!keys(receipt2,'approval,signature') || !/^[a-f0-9]{128}$/.test(receipt2.signature??'') ||
+          !keys(c,'articleId,articleSha256,contentDigest,images,previousArticleSha256,previousReceiptSha256,repo,reviewEvidenceSha256,reviewKind,revision,slug,type,verdict') ||
+          c.type!=='bloknotik/website-media-correction/1' || c.repo!==repo || c.verdict!=='APPROVED' ||
+          c.articleId!==a.articleId || c.slug!==a.slug || c.revision!==a.revision+1 ||
+          c.previousReceiptSha256!==sha(receiptBytes) || c.previousArticleSha256!==a.articleSha256 ||
+          !digest.test(c.contentDigest??'') || !digest.test(c.articleSha256??'') || !digest.test(c.reviewEvidenceSha256??'') ||
+          !['owner_visual_review','independent_visual_review'].includes(c.reviewKind) ||
+          !Array.isArray(c.images) || c.images.length!==2 ||
+          !verify(null,signedBytes(c),key,Buffer.from(receipt2.signature,'hex'))) die('Untrusted independent media correction');
+      if(digests.has(c.contentDigest)) die('Duplicate correction digest');
+      digests.add(c.contentDigest);
+      const revised=JSON.parse(requireBlob(cwd,after,articlePath,c.articleSha256).toString('utf8'));
+      const immutable=(r)=>{
+        const {revision,approval,images,dates,editorial,...rest}=r;
+        const {updated,...fixedDates}=dates;
+        const {revision:editorialRevision,media,...fixedEditorial}=editorial;
+        return {...rest,dates:fixedDates,editorial:fixedEditorial,checks:approval?.checks};
+      };
+      if (revised.revision!==c.revision || revised.editorial?.revision!==c.revision ||
+          revised.approval?.revision!==c.revision || revised.status!=='published' || revised.demo!==false ||
+          canonical(immutable(source))!==canonical(immutable(revised)) ||
+          sha(signedBytes(revised.editorial))!==c.contentDigest ||
+          !Number.isFinite(Date.parse(revised.dates.updated)) ||
+          Date.parse(revised.dates.updated)<Date.parse(source.dates.updated) ||
+          Date.parse(revised.approval.approvedAt)>Date.parse(revised.dates.updated) ||
+          !Array.isArray(revised.images) || revised.images.length!==2 || !Array.isArray(revised.editorial.media) || revised.editorial.media.length!==2) die('Media correction changed immutable editorial content');
+      const newImages=new Set();
+      for(const im of c.images){
+        if(!keys(im,'path,sha256')||!imagePattern.test(im.path??'')||!digest.test(im.sha256??'')||
+           !im.path.includes('/'+im.sha256+'.')||newImages.has(im.path)||approvedImages.has(im.path)) die('Invalid corrected image approval');
+        requireBlob(cwd,after,im.path,im.sha256);newImages.add(im.path);allowed.add(im.path);
+      }
+      const topRef=new Set(revised.images.map(im=>'public'+im.src));
+      const editorialRef=new Set(revised.editorial.media.map(im=>'public'+im.src));
+      if(topRef.size!==2||editorialRef.size!==2||[...newImages].some(p=>!topRef.has(p)||!editorialRef.has(p))||
+         revised.images.filter(im=>im.kind==='cover').length!==1||revised.images.filter(im=>im.kind==='clean').length!==1||
+         revised.editorial.media.some(im=>im.rights!=='generated'||im.hasTextOverlay!==(im.kind==='cover'))) die('Corrected image references differ');
+      allowed.add(archivePath);allowed.add(correctionPath);
+    }
     allowed.add(file); allowed.add(articlePath);
   }
   for (const file of after.keys()) {
@@ -135,7 +186,9 @@ function checkReleaseRendered(cwd, commit) {
   const tracked = tree(cwd, commit);
   for (const [name, entry] of tracked) {
     if (!/^\.release\/[a-z0-9-]+\.json$/.test(name)) continue;
-    const { approval } = JSON.parse(blob(cwd, entry).toString('utf8'));
+    let { approval } = JSON.parse(blob(cwd, entry).toString('utf8'));
+    const correction=tracked.get(correctionDir+approval.slug+'.json');
+    if(correction) approval=JSON.parse(blob(cwd,correction).toString('utf8')).approval;
     const recipe = JSON.parse(requireBlob(cwd, tracked, 'src/content/recipes/' + approval.slug + '.json', approval.articleSha256));
     const html = readFileSync('dist/recipes/' + approval.slug + '/index.html', 'utf8');
     const schemas = Array.from(html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs), m => JSON.parse(m[1]));
