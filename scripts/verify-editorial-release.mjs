@@ -4,6 +4,11 @@ import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const repo = 'sng216-web/bloknotik-recipes';
+// Historical approval is immutable and retains its original, retired verification key.
+// The current repository variable authorizes only approvals added after this migration.
+const legacyReceiptPath = '.release/sup-pyure-iz-batata.json';
+const legacyReceiptSha256 = 'd29c7a2cf8c353f2f9bf4922590b8d89c3a6ac119d60b2d641b77f87474ddfef';
+const legacyPublicKey64 = 'MCowBQYDK2VwAyEA/jpDIjxVsfRuefgKH3aKrdth0D++SkEPSFaSt9ny2EI=';
 const digest = /^[a-f0-9]{64}$/;
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const idPattern = /^[a-zA-Z0-9_-]{1,128}$/;
@@ -46,6 +51,8 @@ export function checkRelease({ cwd, base, current, key64, previous }) {
       !/^[A-Za-z0-9+/]{59}=$/.test(key64 ?? '')) die('Release policy not configured');
   const key = createPublicKey({ key: Buffer.from(key64, 'base64'), type: 'spki', format: 'der' });
   if (key.asymmetricKeyType !== 'ed25519' || key.export({ type: 'spki', format: 'der' }).toString('base64') !== key64) die('Invalid auditor key');
+  const legacyKey = createPublicKey({ key: Buffer.from(legacyPublicKey64, 'base64'), type: 'spki', format: 'der' });
+  if (key.equals(legacyKey)) die('New independent auditor key required');
   git(cwd, 'merge-base', '--is-ancestor', base, current);
   if (git(cwd, 'rev-parse', 'HEAD').toString('utf8').trim() !== current ||
       git(cwd, 'status', '--porcelain', '--untracked-files=all').length) die('Checkout differs from release candidate');
@@ -57,18 +64,23 @@ export function checkRelease({ cwd, base, current, key64, previous }) {
     if (file.startsWith('.release/') && !before.has(file) && !same(entry, after.get(file))) die('Prior release receipt is immutable');
   }
   for (const [file, entry] of before) {
-    if (file.startsWith('.release/') && file !== '.release/.gitkeep') die('Baseline must not absorb new approvals');
+    if (file.startsWith('.release/') && file !== '.release/.gitkeep' && file !== legacyReceiptPath) die('Baseline must not absorb new approvals');
     if (!same(entry, after.get(file))) die('Trusted baseline was modified: ' + file);
   }
+  requireBlob(cwd, before, legacyReceiptPath, legacyReceiptSha256);
   const allowed = new Set();
   const ids = new Set();
   const digests = new Set();
   for (const [file, entry] of after) {
-    if (!file.startsWith('.release/') || before.has(file)) continue;
+    if (!file.startsWith('.release/') || file === '.release/.gitkeep') continue;
+    const historical = file === legacyReceiptPath;
+    if (historical && (!same(before.get(file), entry))) die('Legacy approval changed');
+    if (!historical && before.has(file)) die('Unexpected baseline approval');
     const match = /^\.release\/([a-z0-9]+(?:-[a-z0-9]+)*)\.json$/.exec(file);
     if (!match || entry.mode !== '100644') die('Invalid release receipt location');
     const receiptBytes = blob(cwd, entry);
     if (receiptBytes.length > 10 * 1024) die('Oversized release receipt');
+    if (historical && sha(receiptBytes) !== legacyReceiptSha256) die('Legacy receipt digest differs');
     const receipt = JSON.parse(receiptBytes.toString('utf8'));
     if (!keys(receipt, 'approval,signature') || !/^[a-f0-9]{128}$/.test(receipt.signature ?? '')) die('Invalid release receipt');
     const a = receipt.approval;
@@ -78,11 +90,11 @@ export function checkRelease({ cwd, base, current, key64, previous }) {
         !idPattern.test(a.articleId ?? '') || !Number.isSafeInteger(a.revision) || a.revision < 1 ||
         !digest.test(a.contentDigest ?? '') || !digest.test(a.articleSha256 ?? '') ||
         !Array.isArray(a.images) || a.images.length !== 2 ||
-        !verify(null, signedBytes(a), key, Buffer.from(receipt.signature, 'hex'))) die('Untrusted independent approval');
+        !verify(null, signedBytes(a), historical ? legacyKey : key, Buffer.from(receipt.signature, 'hex'))) die('Untrusted independent approval');
     if (ids.has(a.articleId) || digests.has(a.contentDigest)) die('Duplicate article or approval digest');
     ids.add(a.articleId); digests.add(a.contentDigest);
     const articlePath = 'src/content/recipes/' + a.slug + '.json';
-    if (before.has(articlePath)) die('Cannot reuse a baseline article');
+    if (historical ? !same(before.get(articlePath), after.get(articlePath)) : before.has(articlePath)) die('Baseline article scope differs');
     const source = JSON.parse(requireBlob(cwd, after, articlePath, a.articleSha256).toString('utf8'));
     if (source.id !== a.articleId || source.revision !== a.revision || source.slug !== a.slug || source.status !== 'published' ||
         source.demo !== false || !Array.isArray(source.images) || source.images.length !== 2 ||
