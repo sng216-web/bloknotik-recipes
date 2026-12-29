@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "id": "bloknotik-urgent-656001359-sour-cream-lemon-cake",
-  "revision": 6,
+  "revision": 7,
   "slug": "limonnyy-keks-na-smetane",
   "title": "Лимонный кекс на сметане",
   "description": "Домашний кекс в форме 21 см, выпечка при 160 °C около 40 минут",
@@ -66,29 +66,29 @@
   ],
   "images": [
     {
-      "src": "/images/31a9bb5580f5cce32b0e687ca6e4f1a76034bd7e610c12df4ce1187efe112db6.webp",
-      "alt": "Редакционная иллюстрация лимонного кекса на сметане, с заголовком",
+      "src": "/images/acb7a29e3300b33eb2f1ac2b7a56d9cfc2debfa230061a1ea23d9dc701feee58.webp",
+      "alt": "Фотореалистичное изображение лимонного кекса на сметане с заголовком",
       "width": 1920,
       "height": 1080,
       "kind": "cover",
-      "credit": "Редакционная иллюстрация «Блокнотика»",
-      "rights": "owned",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
       "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
     },
     {
-      "src": "/images/aa97fe1c3881b8ad98a56c233cd887525a122db5a540f7140a962da21cb48fb2.webp",
-      "alt": "Редакционная иллюстрация круглого золотистого лимонного кекса с прозрачной лимонной глазурью и отдельным кусочком",
+      "src": "/images/02ce335e47a607d59ef898daae8c1bd5f044eb74afdfcc256119fdf91d87620b.webp",
+      "alt": "Домашний золотистый лимонный кекс с лимонами и прозрачной глазурью, в разрезе",
       "width": 1920,
       "height": 1080,
       "kind": "clean",
-      "credit": "Редакционная иллюстрация «Блокнотика»",
-      "rights": "owned",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
       "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
     }
   ],
   "dates": {
     "created": "2026-12-29T00:00:12.834Z",
-    "updated": "2026-12-29T22:18:11.957Z",
+    "updated": "2026-12-29T23:53:30.320Z",
     "published": "2026-12-29T22:18:11.957Z"
   },
   "category": "baking",
@@ -114,11 +114,11 @@
     }
   ],
   "approval": {
-    "reviewId": "local-4be279e50f54bc181d507a0fc7805cc28816af8e",
-    "revision": 6,
-    "reviewer": "Независимый аудитор Блокнотика",
-    "approvedAt": "2026-12-29T22:18:11.957Z",
-    "contentDigest": "0e86db8b9ffb36597087a6bb67349052c7fe68498c0be5729f7a822032b701d9",
+    "reviewId": "owner-visual-c198d1af2a05b1d2262b71ef4e5715f7c209911a",
+    "revision": 7,
+    "reviewer": "Наталья и независимый визуальный аудитор Блокнотика",
+    "approvedAt": "2026-12-29T23:53:30.320Z",
+    "contentDigest": "06f177f88021f638d1b4f260e2dc5a9e694bf822495be141a75556c55f3cc970",
     "checks": {
       "completeness": true,
       "cookingLogic": true,
@@ -132,7 +132,7 @@
     "schemaVersion": "2.0.0",
     "articleId": "bloknotik-urgent-656001359-sour-cream-lemon-cake",
     "slug": "limonnyy-keks-na-smetane",
-    "revision": 6,
+    "revision": 7,
     "createdAt": "2026-12-29T00:00:12.834Z",
     "category": "baking",
     "demo": false,
@@ -347,29 +347,29 @@
     "media": [
       {
         "schemaVersion": "2.0.0",
-        "id": "31a9bb5580f5cce32b0e687ca6e4f1a76034bd7e610c12df4ce1187efe112db6",
+        "id": "acb7a29e3300b33eb2f1ac2b7a56d9cfc2debfa230061a1ea23d9dc701feee58",
         "kind": "cover",
-        "src": "/images/31a9bb5580f5cce32b0e687ca6e4f1a76034bd7e610c12df4ce1187efe112db6.webp",
+        "src": "/images/acb7a29e3300b33eb2f1ac2b7a56d9cfc2debfa230061a1ea23d9dc701feee58.webp",
         "mimeType": "image/webp",
         "width": 1920,
         "height": 1080,
-        "alt": "Редакционная иллюстрация лимонного кекса на сметане, с заголовком",
-        "rights": "owned",
-        "credit": "Редакционная иллюстрация «Блокнотика»",
+        "alt": "Фотореалистичное изображение лимонного кекса на сметане с заголовком",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
         "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
         "hasTextOverlay": true
       },
       {
         "schemaVersion": "2.0.0",
-        "id": "aa97fe1c3881b8ad98a56c233cd887525a122db5a540f7140a962da21cb48fb2",
+        "id": "02ce335e47a607d59ef898daae8c1bd5f044eb74afdfcc256119fdf91d87620b",
         "kind": "clean",
-        "src": "/images/aa97fe1c3881b8ad98a56c233cd887525a122db5a540f7140a962da21cb48fb2.webp",
+        "src": "/images/02ce335e47a607d59ef898daae8c1bd5f044eb74afdfcc256119fdf91d87620b.webp",
         "mimeType": "image/webp",
         "width": 1920,
         "height": 1080,
-        "alt": "Редакционная иллюстрация круглого золотистого лимонного кекса с прозрачной лимонной глазурью и отдельным кусочком",
-        "rights": "owned",
-        "credit": "Редакционная иллюстрация «Блокнотика»",
+        "alt": "Домашний золотистый лимонный кекс с лимонами и прозрачной глазурью, в разрезе",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
         "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
         "hasTextOverlay": false
       }
