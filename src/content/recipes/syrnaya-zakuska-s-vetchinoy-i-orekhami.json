@@ -1,0 +1,288 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-urgent-656001359-cheese-log",
+  "revision": 5,
+  "slug": "syrnaya-zakuska-s-vetchinoy-i-orekhami",
+  "title": "Сырная закуска с ветчиной и орехами",
+  "description": "Сыр, ветчина, орехи и сладкий перец: смешай и охлади",
+  "introduction": "Собираем холодную закуску из сыра и ветчины.",
+  "ingredients": [
+    {
+      "name": "Тёртый сыр",
+      "quantity": "4 чашки"
+    },
+    {
+      "name": "Готовая к употреблению ветчина, нарезанная",
+      "quantity": "4 ст. л."
+    },
+    {
+      "name": "Грецкие орехи",
+      "quantity": "1/2 чашки"
+    },
+    {
+      "name": "Зелёный сладкий перец",
+      "quantity": "1/2 шт."
+    },
+    {
+      "name": "Чеснок",
+      "quantity": "2-3 зубчика"
+    },
+    {
+      "name": "Майонез",
+      "quantity": "2-3 ст. л."
+    }
+  ],
+  "steps": [
+    {
+      "text": "Смешай все ингредиенты. Следи, чтобы масса не получилась слишком жидкой."
+    },
+    {
+      "text": "Охлади в холодильнике."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/eef29daa8b5bce77592f8bfc0f66b4bbbde9d7dabccc13da74699e08150713e5.webp",
+      "alt": "Домашнее фото: Сырная закуска с ветчиной и орехами с заголовком",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/283b31925aa948bf99b27e08c2c1fde4fd2599ad10662326a2d61f70d000de2b.webp",
+      "alt": "Домашнее фотореалистичное изображение блюда: Сырная закуска с ветчиной и орехами",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2026-12-30T00:20:54.519Z",
+    "updated": "2026-12-30T18:05:30.683Z",
+    "published": "2026-12-30T18:05:30.683Z"
+  },
+  "category": "salads",
+  "status": "published",
+  "demo": false,
+  "tags": [
+    "закуска",
+    "сыр",
+    "новогодний стол"
+  ],
+  "sources": [
+    {
+      "title": "Wickham family recipes (CC BY 4.0, перевод и адаптация)",
+      "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/entrees/cheese-log.md"
+    },
+    {
+      "title": "Creative Commons Attribution 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "USDA: готовая и требующая приготовления ветчина",
+      "url": "https://ask.fsis.usda.gov/article/What-is-the-difference-between-ready-to-cook-and-ready-to-eat-hams"
+    },
+    {
+      "title": "USDA: скоропортящиеся продукты",
+      "url": "https://ask.fsis.usda.gov/article/What-foods-are-perishable"
+    }
+  ],
+  "approval": {
+    "reviewId": "independent-local-bc72c6245c6fbf70ca8e6df0fe5d163ce287e917",
+    "revision": 5,
+    "reviewer": "Независимый аудитор Блокнотика",
+    "approvedAt": "2026-12-30T18:05:30.683Z",
+    "contentDigest": "a078051e1bea88a31090374eade75194f71c02c2d5dbeeead0b4972a16286c6a",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-urgent-656001359-cheese-log",
+    "slug": "syrnaya-zakuska-s-vetchinoy-i-orekhami",
+    "revision": 5,
+    "createdAt": "2026-12-30T00:20:54.519Z",
+    "category": "salads",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-30T00:20:54.519Z",
+        "evidence": "Verified exact pinned source SHA256 fbca744d31eff19fd7ded711a9ab71d2bae0799851820d7ca7ce508f23bac275; Wickham CC BY 4.0 proof e026c4b928109e1c47f7d58070784f770d78a75801ecb7a2bb735aa5e96b7b49. Quantities and method source-bound; omitted unsupported fields. Точная продолжительность охлаждения и порции не указаны. Название cheese log подразумевает подачу плотной массы; исходный метод только смешать и охладить, не вводить обязательную форму/украшение."
+      },
+      "sources": [
+        {
+          "id": "wickham-cheese",
+          "title": "Wickham family recipes (CC BY 4.0, перевод и адаптация)",
+          "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/entrees/cheese-log.md",
+          "accessedAt": "2026-12-30T00:20:54.519Z"
+        },
+        {
+          "id": "cc-by-4",
+          "title": "Creative Commons Attribution 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "accessedAt": "2026-12-30T00:20:54.519Z"
+        },
+        {
+          "id": "usda-ham",
+          "title": "USDA: готовая и требующая приготовления ветчина",
+          "url": "https://ask.fsis.usda.gov/article/What-is-the-difference-between-ready-to-cook-and-ready-to-eat-hams",
+          "accessedAt": "2026-12-30T00:20:54.519Z"
+        },
+        {
+          "id": "usda-perishable",
+          "title": "USDA: скоропортящиеся продукты",
+          "url": "https://ask.fsis.usda.gov/article/What-foods-are-perishable",
+          "accessedAt": "2026-12-30T00:20:54.519Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "cheese",
+          "name": "Тёртый сыр",
+          "amount": "4",
+          "unit": "чашки",
+          "sourceIds": [
+            "wickham-cheese"
+          ]
+        },
+        {
+          "id": "ham",
+          "name": "Готовая к употреблению ветчина, нарезанная",
+          "amount": "4",
+          "unit": "ст. л.",
+          "sourceIds": [
+            "wickham-cheese"
+          ]
+        },
+        {
+          "id": "walnuts",
+          "name": "Грецкие орехи",
+          "amount": "1/2",
+          "unit": "чашки",
+          "sourceIds": [
+            "wickham-cheese"
+          ]
+        },
+        {
+          "id": "pepper",
+          "name": "Зелёный сладкий перец",
+          "amount": "1/2",
+          "unit": "шт.",
+          "sourceIds": [
+            "wickham-cheese"
+          ]
+        },
+        {
+          "id": "garlic",
+          "name": "Чеснок",
+          "amount": "2-3",
+          "unit": "зубчика",
+          "sourceIds": [
+            "wickham-cheese"
+          ]
+        },
+        {
+          "id": "mayo",
+          "name": "Майонез",
+          "amount": "2-3",
+          "unit": "ст. л.",
+          "sourceIds": [
+            "wickham-cheese"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix",
+          "instruction": "Смешай все ингредиенты. Следи, чтобы масса не получилась слишком жидкой.",
+          "sourceIds": [
+            "wickham-cheese"
+          ],
+          "safety": []
+        },
+        {
+          "id": "chill",
+          "instruction": "Охлади в холодильнике.",
+          "sourceIds": [
+            "wickham-cheese"
+          ],
+          "safety": []
+        }
+      ],
+      "safety": [
+        {
+          "value": "Используй готовую к употреблению ветчину; до подачи храни закуску в холодильнике.",
+          "sourceIds": [
+            "usda-ham",
+            "usda-perishable"
+          ]
+        }
+      ]
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Сырная закуска с ветчиной и орехами",
+      "seoTitle": "Сырная закуска с ветчиной и орехами",
+      "metaDescription": "Сыр, ветчина, орехи и сладкий перец: смешай и охлади",
+      "introduction": "Собираем холодную закуску из сыра и ветчины.",
+      "narrative": [
+        "Смешай натёртый сыр, нарезанную ветчину, грецкие орехи, зелёный перец и чеснок. Добавь майонез и аккуратно перемешай до однородности. Главное – не переборщить с соусом, чтобы масса не стала жидкой. Отправь в холодильник, чтобы всё хорошо пропиталось и застыло."
+      ],
+      "tips": [
+        "По желанию можно добавить каплю лимонного сока для свежести вкуса."
+      ],
+      "conclusion": "Приятного аппетита, это быстро и вкусно.",
+      "zenTitle": "Сырная закуска с ветчиной и орехами",
+      "tags": [
+        "закуска",
+        "сыр",
+        "новогодний стол"
+      ]
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "eef29daa8b5bce77592f8bfc0f66b4bbbde9d7dabccc13da74699e08150713e5",
+        "kind": "cover",
+        "src": "/images/eef29daa8b5bce77592f8bfc0f66b4bbbde9d7dabccc13da74699e08150713e5.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фото: Сырная закуска с ветчиной и орехами с заголовком",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "283b31925aa948bf99b27e08c2c1fde4fd2599ad10662326a2d61f70d000de2b",
+        "kind": "clean",
+        "src": "/images/283b31925aa948bf99b27e08c2c1fde4fd2599ad10662326a2d61f70d000de2b.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фотореалистичное изображение блюда: Сырная закуска с ветчиной и орехами",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {}
+}
