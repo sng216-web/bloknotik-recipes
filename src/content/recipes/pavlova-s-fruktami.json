@@ -1,0 +1,372 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-urgent-656001359-pavlova-fruit",
+  "revision": 3,
+  "slug": "pavlova-s-fruktami",
+  "title": "Десерт Павлова со сливками и фруктами",
+  "description": "Домашнее безе со взбитыми сливками и свежими фруктами",
+  "introduction": "Я только что выдохнула после дедлайна и бегу печь павлову, чтобы хоть немного сладкого осталось для души.",
+  "ingredients": [
+    {
+      "name": "Яичные белки",
+      "quantity": "4 шт."
+    },
+    {
+      "name": "Уксус",
+      "quantity": "1 ч. л."
+    },
+    {
+      "name": "Холодная вода",
+      "quantity": "3 ст. л."
+    },
+    {
+      "name": "Ванильная эссенция (чистого экстракта нужно меньше)",
+      "quantity": "1 ч. л."
+    },
+    {
+      "name": "Мелкий сахар",
+      "quantity": "1 чашка"
+    },
+    {
+      "name": "Кукурузный крахмал",
+      "quantity": "3 ч. л."
+    },
+    {
+      "name": "Масло для смазывания противня",
+      "quantity": "для формы"
+    },
+    {
+      "name": "Взбитые сливки",
+      "quantity": "для украшения"
+    },
+    {
+      "name": "Киви, клубника, ломтики персиков или другие фрукты по вкусу",
+      "quantity": "для украшения"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Взбей белки до стойкой пены, добавь холодную воду и снова взбей."
+    },
+    {
+      "text": "Постепенно, продолжая взбивать, добавь сахар. Снизь скорость и введи уксус, ваниль и крахмал."
+    },
+    {
+      "text": "Выложи массу горкой размером примерно с блюдце на смазанный противень и выпекай при 150 °C 45 минут. Температура: 150 °C. Время: 45 мин."
+    },
+    {
+      "text": "Оставь основу остывать в духовке."
+    },
+    {
+      "text": "Укрась остывшее безе взбитыми сливками и фруктами по вкусу."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/d89cb7913e6b2a952d94433010729da372de65e13e7129fe0aa6e9607a3ba831.webp",
+      "alt": "Домашнее фото: Десерт Павлова со сливками и фруктами с заголовком",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/db9b554fecdec55097cb0eebe4d9ec6dd3a1e3bbb5dbd6242d7efaf637ce7197.webp",
+      "alt": "Домашнее фотореалистичное изображение блюда: Десерт Павлова со сливками и фруктами",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2026-12-30T07:04:24.945Z",
+    "updated": "2026-12-31T06:05:30.035Z",
+    "published": "2026-12-31T06:05:30.035Z"
+  },
+  "category": "desserts",
+  "status": "published",
+  "demo": false,
+  "tags": [
+    "десерт",
+    "безе",
+    "новогодний стол"
+  ],
+  "sources": [
+    {
+      "title": "Wickham family recipes; самостоятельный перевод и адаптация Блокнотика",
+      "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/desserts/pavlova.md"
+    },
+    {
+      "title": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "USDA: хранение скоропортящихся продуктов",
+      "url": "https://ask.fsis.usda.gov/article/What-foods-are-perishable"
+    }
+  ],
+  "approval": {
+    "reviewId": "independent-local-fc09ab25a4fa95129c055b61338240d50d619798",
+    "revision": 3,
+    "reviewer": "Независимый аудитор Блокнотика",
+    "approvedAt": "2026-12-31T06:05:30.035Z",
+    "contentDigest": "7ca369e7db91edc66d27445f23d6826e829a2475153cbe3bb4f03a4bdaa59667",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-urgent-656001359-pavlova-fruit",
+    "slug": "pavlova-s-fruktami",
+    "revision": 3,
+    "createdAt": "2026-12-30T07:04:24.945Z",
+    "category": "desserts",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-30T07:04:24.945Z",
+        "evidence": "Точный закреплённый Git blob f956beabc176c7942e65d5408a92e77b1334d2d4, SHA256 8a570efec1ae646868b05475ed6f5b6cf3fb7af84eb87cbb7116e70c7bd08486; самостоятельно сформулированные проверенные факты. Количество сливок, фруктов, смазки и порций не задано."
+      },
+      "sources": [
+        {
+          "id": "wickham-pavlova",
+          "title": "Wickham family recipes; самостоятельный перевод и адаптация Блокнотика",
+          "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/desserts/pavlova.md",
+          "accessedAt": "2026-12-30T07:04:24.945Z"
+        },
+        {
+          "id": "source-licence",
+          "title": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "accessedAt": "2026-12-30T07:04:24.945Z"
+        },
+        {
+          "id": "usda-perishable",
+          "title": "USDA: хранение скоропортящихся продуктов",
+          "url": "https://ask.fsis.usda.gov/article/What-foods-are-perishable",
+          "accessedAt": "2026-12-30T07:04:24.945Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "egg-white",
+          "name": "Яичные белки",
+          "amount": "4",
+          "unit": "шт.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ]
+        },
+        {
+          "id": "vinegar",
+          "name": "Уксус",
+          "amount": "1",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ]
+        },
+        {
+          "id": "water",
+          "name": "Холодная вода",
+          "amount": "3",
+          "unit": "ст. л.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ]
+        },
+        {
+          "id": "vanilla",
+          "name": "Ванильная эссенция (чистого экстракта нужно меньше)",
+          "amount": "1",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ]
+        },
+        {
+          "id": "sugar",
+          "name": "Мелкий сахар",
+          "amount": "1",
+          "unit": "чашка",
+          "sourceIds": [
+            "wickham-pavlova"
+          ]
+        },
+        {
+          "id": "starch",
+          "name": "Кукурузный крахмал",
+          "amount": "3",
+          "unit": "ч. л.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ]
+        },
+        {
+          "id": "grease",
+          "name": "Масло для смазывания противня",
+          "amount": "для",
+          "unit": "формы",
+          "sourceIds": [
+            "wickham-pavlova"
+          ]
+        },
+        {
+          "id": "cream",
+          "name": "Взбитые сливки",
+          "amount": "для",
+          "unit": "украшения",
+          "sourceIds": [
+            "wickham-pavlova"
+          ]
+        },
+        {
+          "id": "fruit",
+          "name": "Киви, клубника, ломтики персиков или другие фрукты по вкусу",
+          "amount": "для",
+          "unit": "украшения",
+          "sourceIds": [
+            "wickham-pavlova"
+          ]
+        }
+      ],
+      "cookMinutes": {
+        "value": 45,
+        "sourceIds": [
+          "wickham-pavlova"
+        ]
+      },
+      "steps": [
+        {
+          "id": "whisk",
+          "instruction": "Взбей белки до стойкой пены, добавь холодную воду и снова взбей.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ],
+          "safety": []
+        },
+        {
+          "id": "sugar",
+          "instruction": "Постепенно, продолжая взбивать, добавь сахар. Снизь скорость и введи уксус, ваниль и крахмал.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ],
+          "safety": []
+        },
+        {
+          "id": "bake",
+          "instruction": "Выложи массу горкой размером примерно с блюдце на смазанный противень и выпекай при 150 °C 45 минут.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ],
+          "temperatureC": {
+            "value": 150,
+            "sourceIds": [
+              "wickham-pavlova"
+            ]
+          },
+          "durationMinutes": {
+            "value": 45,
+            "sourceIds": [
+              "wickham-pavlova"
+            ]
+          },
+          "safety": []
+        },
+        {
+          "id": "cool",
+          "instruction": "Оставь основу остывать в духовке.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ],
+          "safety": []
+        },
+        {
+          "id": "serve",
+          "instruction": "Укрась остывшее безе взбитыми сливками и фруктами по вкусу.",
+          "sourceIds": [
+            "wickham-pavlova"
+          ],
+          "safety": []
+        }
+      ],
+      "safety": [
+        {
+          "value": "После украшения сливками держи десерт в холодильнике до подачи.",
+          "sourceIds": [
+            "usda-perishable"
+          ]
+        }
+      ]
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Десерт Павлова со сливками и фруктами",
+      "seoTitle": "Десерт Павлова со сливками и фруктами",
+      "metaDescription": "Домашнее безе со взбитыми сливками и свежими фруктами",
+      "introduction": "Я только что выдохнула после дедлайна и бегу печь павлову, чтобы хоть немного сладкого осталось для души.",
+      "narrative": [
+        "Белки взбиваю с холодной водой, сахаром, уксусом, ванилью и крахмалом, а потом горкой на противень."
+      ],
+      "tips": [
+        "Если боишься, что меренга опадет, просто не открывай духовку первые сорок минут."
+      ],
+      "conclusion": "Сверху уже ждут взбитые сливки, киви и клубника, а ты как, любишь персики?",
+      "zenTitle": "Десерт Павлова со сливками и фруктами",
+      "tags": [
+        "десерт",
+        "безе",
+        "новогодний стол"
+      ]
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "d89cb7913e6b2a952d94433010729da372de65e13e7129fe0aa6e9607a3ba831",
+        "kind": "cover",
+        "src": "/images/d89cb7913e6b2a952d94433010729da372de65e13e7129fe0aa6e9607a3ba831.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фото: Десерт Павлова со сливками и фруктами с заголовком",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "db9b554fecdec55097cb0eebe4d9ec6dd3a1e3bbb5dbd6242d7efaf637ce7197",
+        "kind": "clean",
+        "src": "/images/db9b554fecdec55097cb0eebe4d9ec6dd3a1e3bbb5dbd6242d7efaf637ce7197.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фотореалистичное изображение блюда: Десерт Павлова со сливками и фруктами",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {
+    "cookMinutes": {
+      "value": 45,
+      "confirmed": true
+    }
+  }
+}
