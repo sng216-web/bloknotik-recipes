@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-urgent-656001359-tuna-salad",
+  "revision": 2,
+  "slug": "salat-iz-tuntsa-s-marinovannymi-ogurtsami",
+  "title": "Салат-закуска из тунца с маринованными огурцами",
+  "description": "Тунец, майонез и огуречная приправа: закуска за несколько минут",
+  "introduction": "Вечером после бесконечного совещания я открываю холодильник и нахожу забытую банку тунца.",
+  "ingredients": [
+    {
+      "name": "Белый консервированный тунец, слить жидкость",
+      "quantity": "1 банка (7 унций, около 198 г)"
+    },
+    {
+      "name": "Майонез",
+      "quantity": "6 ст. л."
+    },
+    {
+      "name": "Сладкая приправа из мелко нарезанных маринованных огурцов (sweet pickle relish)",
+      "quantity": "1 ст. л."
+    },
+    {
+      "name": "Чесночный порошок (по желанию)",
+      "quantity": "1 щепотка"
+    },
+    {
+      "name": "Белый уксус или лимонный сок (по желанию)",
+      "quantity": "2 ст. л."
+    },
+    {
+      "name": "Тёртый сыр (по желанию)",
+      "quantity": "1 чашка"
+    },
+    {
+      "name": "Яйцо, сваренное вкрутую и нарезанное (по желанию)",
+      "quantity": "1 шт."
+    },
+    {
+      "name": "Соль (по желанию)",
+      "quantity": "по вкусу"
+    },
+    {
+      "name": "Перец (по желанию)",
+      "quantity": "по вкусу"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Смешай тунец, майонез и сладкую огуречную приправу в миске."
+    },
+    {
+      "text": "При желании добавь уксус или лимонный сок, тёртый сыр либо нарезанное варёное яйцо."
+    },
+    {
+      "text": "По желанию приправь чесночным порошком, солью и перцем."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/e034a8b4be51f5571fb2944ff786999b79a66f3dcbcd81e68d91b0c02310e9bd.webp",
+      "alt": "Домашнее фото: Салат-закуска из тунца с маринованными огурцами с заголовком",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/73802a201f9c9bc19103929c29197e9497f41a748d88b8fe793a8440dd97a60f.webp",
+      "alt": "Домашнее фотореалистичное изображение блюда: Салат-закуска из тунца с маринованными огурцами",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2026-12-30T06:45:50.791Z",
+    "updated": "2026-12-31T06:05:31.253Z",
+    "published": "2026-12-31T06:05:31.253Z"
+  },
+  "category": "salads",
+  "status": "published",
+  "demo": false,
+  "tags": [
+    "тунец",
+    "салат",
+    "закуска"
+  ],
+  "sources": [
+    {
+      "title": "scary90, Based Cooking; самостоятельный перевод и адаптация Блокнотика",
+      "url": "https://github.com/LukeSmithxyz/based.cooking/blob/a3eca801de59267d54e982a7f0e8e043a5532e/content/tuna-salad.md"
+    },
+    {
+      "title": "Unlicense / public domain declaration",
+      "url": "https://unlicense.org/"
+    },
+    {
+      "title": "USDA: хранение скоропортящихся продуктов",
+      "url": "https://ask.fsis.usda.gov/article/What-foods-are-perishable"
+    }
+  ],
+  "approval": {
+    "reviewId": "independent-local-ad7e17f00dee21266ca0b0a40e7f5b5971a78f24",
+    "revision": 2,
+    "reviewer": "Независимый аудитор Блокнотика",
+    "approvedAt": "2026-12-31T06:05:31.253Z",
+    "contentDigest": "7aff09754bcf7eb77723b877d8794d271e882367a8a4481966f484fc94550cfe",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-urgent-656001359-tuna-salad",
+    "slug": "salat-iz-tuntsa-s-marinovannymi-ogurtsami",
+    "revision": 2,
+    "createdAt": "2026-12-30T06:45:50.791Z",
+    "category": "salads",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-30T06:45:50.791Z",
+        "evidence": "Точные исходные байты, сверенные с закреплённым Git blob, SHA256 26804dd9b25ecbc2fa7c9f0d80f4ddd4d73c4a9d42d326b59f42c709564091ba. Самостоятельное русское изложение проверенных ингредиентов и технологии. Источник и сведения о правах d1c440b9e392a7d69b214331012882ab0f6d7720220b71db65363eafc76c0cd1. 3 порции, 5 минут подготовки. Sweet pickle relish — сладкая приправа из мелко нарезанных маринованных огурцов; не путать со свежими. Чесночный порошок, уксус/лимон, сыр и яйцо необязательны, не включать все в основную рецептуру обязательно."
+      },
+      "sources": [
+        {
+          "id": "based-tuna",
+          "title": "scary90, Based Cooking; самостоятельный перевод и адаптация Блокнотика",
+          "url": "https://github.com/LukeSmithxyz/based.cooking/blob/a3eca801de59267d54e982a7f0e8e043a5532e/content/tuna-salad.md",
+          "accessedAt": "2026-12-30T06:45:50.791Z"
+        },
+        {
+          "id": "source-licence",
+          "title": "Unlicense / public domain declaration",
+          "url": "https://unlicense.org/",
+          "accessedAt": "2026-12-30T06:45:50.791Z"
+        },
+        {
+          "id": "usda-perishable",
+          "title": "USDA: хранение скоропортящихся продуктов",
+          "url": "https://ask.fsis.usda.gov/article/What-foods-are-perishable",
+          "accessedAt": "2026-12-30T06:45:50.791Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "tuna",
+          "name": "Белый консервированный тунец, слить жидкость",
+          "amount": "1",
+          "unit": "банка (7 унций, около 198 г)",
+          "sourceIds": [
+            "based-tuna"
+          ]
+        },
+        {
+          "id": "mayo",
+          "name": "Майонез",
+          "amount": "6",
+          "unit": "ст. л.",
+          "sourceIds": [
+            "based-tuna"
+          ]
+        },
+        {
+          "id": "relish",
+          "name": "Сладкая приправа из мелко нарезанных маринованных огурцов (sweet pickle relish)",
+          "amount": "1",
+          "unit": "ст. л.",
+          "sourceIds": [
+            "based-tuna"
+          ]
+        },
+        {
+          "id": "garlic",
+          "name": "Чесночный порошок (по желанию)",
+          "amount": "1",
+          "unit": "щепотка",
+          "sourceIds": [
+            "based-tuna"
+          ]
+        },
+        {
+          "id": "acid",
+          "name": "Белый уксус или лимонный сок (по желанию)",
+          "amount": "2",
+          "unit": "ст. л.",
+          "sourceIds": [
+            "based-tuna"
+          ]
+        },
+        {
+          "id": "cheese",
+          "name": "Тёртый сыр (по желанию)",
+          "amount": "1",
+          "unit": "чашка",
+          "sourceIds": [
+            "based-tuna"
+          ]
+        },
+        {
+          "id": "egg",
+          "name": "Яйцо, сваренное вкрутую и нарезанное (по желанию)",
+          "amount": "1",
+          "unit": "шт.",
+          "sourceIds": [
+            "based-tuna"
+          ]
+        },
+        {
+          "id": "salt",
+          "name": "Соль (по желанию)",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-tuna"
+          ]
+        },
+        {
+          "id": "pepper",
+          "name": "Перец (по желанию)",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-tuna"
+          ]
+        }
+      ],
+      "servings": {
+        "value": 3,
+        "sourceIds": [
+          "based-tuna"
+        ]
+      },
+      "prepMinutes": {
+        "value": 5,
+        "sourceIds": [
+          "based-tuna"
+        ]
+      },
+      "steps": [
+        {
+          "id": "mix",
+          "instruction": "Смешай тунец, майонез и сладкую огуречную приправу в миске.",
+          "sourceIds": [
+            "based-tuna"
+          ],
+          "safety": []
+        },
+        {
+          "id": "options",
+          "instruction": "При желании добавь уксус или лимонный сок, тёртый сыр либо нарезанное варёное яйцо.",
+          "sourceIds": [
+            "based-tuna"
+          ],
+          "safety": []
+        },
+        {
+          "id": "season",
+          "instruction": "По желанию приправь чесночным порошком, солью и перцем.",
+          "sourceIds": [
+            "based-tuna"
+          ],
+          "safety": []
+        }
+      ],
+      "safety": [
+        {
+          "value": "Если не подаёшь сразу, поставь салат в холодильник.",
+          "sourceIds": [
+            "usda-perishable"
+          ]
+        }
+      ]
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Салат-закуска из тунца с маринованными огурцами",
+      "seoTitle": "Салат-закуска из тунца с маринованными огурцами",
+      "metaDescription": "Тунец, майонез и огуречная приправа: закуска за несколько минут",
+      "introduction": "Вечером после бесконечного совещания я открываю холодильник и нахожу забытую банку тунца.",
+      "narrative": [
+        "Ложка сладкой приправы из маринованных огурцов мгновенно превращает обычный консервированный белок в сочный, пикантный салат, от которого невозможно оторваться."
+      ],
+      "tips": [
+        "Если хочется более сложного вкуса, можно добавить щепотку чесночного порошка или немного лимонного сока, но это строго по желанию."
+      ],
+      "conclusion": "Расскажешь, что ты обычно готовишь, когда сил совсем нет, но голод накрывает с головой?",
+      "zenTitle": "Салат-закуска из тунца с маринованными огурцами",
+      "tags": [
+        "тунец",
+        "салат",
+        "закуска"
+      ]
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "e034a8b4be51f5571fb2944ff786999b79a66f3dcbcd81e68d91b0c02310e9bd",
+        "kind": "cover",
+        "src": "/images/e034a8b4be51f5571fb2944ff786999b79a66f3dcbcd81e68d91b0c02310e9bd.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фото: Салат-закуска из тунца с маринованными огурцами с заголовком",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "73802a201f9c9bc19103929c29197e9497f41a748d88b8fe793a8440dd97a60f",
+        "kind": "clean",
+        "src": "/images/73802a201f9c9bc19103929c29197e9497f41a748d88b8fe793a8440dd97a60f.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фотореалистичное изображение блюда: Салат-закуска из тунца с маринованными огурцами",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {
+    "servings": {
+      "value": 3,
+      "confirmed": true
+    },
+    "prepMinutes": {
+      "value": 5,
+      "confirmed": true
+    }
+  }
+}
