@@ -1,0 +1,314 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-urgent-656001359-parmesan-potatoes",
+  "revision": 3,
+  "slug": "kartofel-s-parmezanom-i-rozmarinom",
+  "title": "Жареный картофель с пармезаном и розмарином",
+  "description": "Картофель на сливочном масле с ароматным розмарином и пармезаном",
+  "introduction": "Утром, когда я уже устала от мыслей о сложном ужине, вспомнила про этот картофель. Никаких лишних движений, только честный вкус. Я ненавижу возиться с десятком ингредиентов, когда хочется просто поесть.",
+  "ingredients": [
+    {
+      "name": "Картофель",
+      "quantity": "2–3 средних клубня"
+    },
+    {
+      "name": "Сливочное масло",
+      "quantity": "немного для жарки"
+    },
+    {
+      "name": "Пармезан",
+      "quantity": "по вкусу"
+    },
+    {
+      "name": "Розмарин (свежий или сушёный)",
+      "quantity": "по вкусу"
+    },
+    {
+      "name": "Соль",
+      "quantity": "по вкусу"
+    },
+    {
+      "name": "Свежемолотый чёрный перец",
+      "quantity": "по вкусу"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Нарежь картофель мелкими кубиками."
+    },
+    {
+      "text": "Разогрей в сковороде немного сливочного масла."
+    },
+    {
+      "text": "Добавь картофель и посоли. Жарь на среднем огне около 20 минут, периодически перемешивая."
+    },
+    {
+      "text": "За 3–5 минут до конца приготовления добавь розмарин и перемешай."
+    },
+    {
+      "text": "Сними с огня, переложи на тарелку, посыпь тёртым пармезаном и свежемолотым перцем."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/3a0124ac464d899b88363464beef37c051c5e3aa38b75b64d2378c9f0939f192.webp",
+      "alt": "Домашнее фото: Жареный картофель с пармезаном и розмарином с заголовком",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/653a586cf36075d948447a64fefdd92191437a02847c46b021552536d2c698fd.webp",
+      "alt": "Домашнее фотореалистичное изображение блюда: Жареный картофель с пармезаном и розмарином",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2026-12-31T06:00:21.623Z",
+    "updated": "2027-01-01T07:05:30.337Z",
+    "published": "2027-01-01T07:05:30.337Z"
+  },
+  "category": "mains",
+  "status": "published",
+  "demo": false,
+  "tags": [
+    "картофель",
+    "гарнир",
+    "пармезан"
+  ],
+  "sources": [
+    {
+      "title": "Yaroslav de la Peña Smirnov, Based Cooking; самостоятельное изложение Блокнотика",
+      "url": "https://github.com/LukeSmithxyz/based.cooking/blob/a3eca801de59267d54e982a7f7a0e8e043a5532e/content/parmesan-potatoes.md"
+    },
+    {
+      "title": "Based Cooking: исходный рецепт",
+      "url": "https://based.cooking/parmesan-potatoes/"
+    },
+    {
+      "title": "Unlicense / public domain declaration",
+      "url": "https://unlicense.org/"
+    }
+  ],
+  "approval": {
+    "reviewId": "independent-local-3924ed3ae29bf1dbbbb5cea864af626349efc185",
+    "revision": 3,
+    "reviewer": "Независимый аудитор Блокнотика",
+    "approvedAt": "2027-01-01T07:05:30.337Z",
+    "contentDigest": "fb50f7fe95154760908a8562af58096a142dbcfbe8f51c5f75e21d2c0e700c75",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-urgent-656001359-parmesan-potatoes",
+    "slug": "kartofel-s-parmezanom-i-rozmarinom",
+    "revision": 3,
+    "createdAt": "2026-12-31T06:00:21.623Z",
+    "category": "mains",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-31T06:00:21.623Z",
+        "evidence": "Сверены точные исходные байты с закреплённым Git blob, SHA256 f95bbaed50f2376d50c5e49d30d08e7a8ce109fbca754bac377195afa676fad4. Независимое русское изложение фактов; сведения об источнике 6fe3fcdcbc8b6bf0eb97cc1880f38231f5688617d8eae4b46e7b210dbd3885d4. Одна сытная порция или две порции гарнира. Масло, сыр и розмарин без точных количеств; не придумывать граммы. Розмарин в конце жарки, сыр и перец после снятия с огня."
+      },
+      "sources": [
+        {
+          "id": "based-parmesan-potatoes",
+          "title": "Yaroslav de la Peña Smirnov, Based Cooking; самостоятельное изложение Блокнотика",
+          "url": "https://github.com/LukeSmithxyz/based.cooking/blob/a3eca801de59267d54e982a7f7a0e8e043a5532e/content/parmesan-potatoes.md",
+          "accessedAt": "2026-12-31T06:00:21.623Z"
+        },
+        {
+          "id": "public-recipe",
+          "title": "Based Cooking: исходный рецепт",
+          "url": "https://based.cooking/parmesan-potatoes/",
+          "accessedAt": "2026-12-31T06:00:21.623Z"
+        },
+        {
+          "id": "source-licence",
+          "title": "Unlicense / public domain declaration",
+          "url": "https://unlicense.org/",
+          "accessedAt": "2026-12-31T06:00:21.623Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "potato",
+          "name": "Картофель",
+          "amount": "2–3",
+          "unit": "средних клубня",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ]
+        },
+        {
+          "id": "butter",
+          "name": "Сливочное масло",
+          "amount": "немного",
+          "unit": "для жарки",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ]
+        },
+        {
+          "id": "parmesan",
+          "name": "Пармезан",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ]
+        },
+        {
+          "id": "rosemary",
+          "name": "Розмарин (свежий или сушёный)",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ]
+        },
+        {
+          "id": "salt",
+          "name": "Соль",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ]
+        },
+        {
+          "id": "pepper",
+          "name": "Свежемолотый чёрный перец",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ]
+        }
+      ],
+      "cookMinutes": {
+        "value": 20,
+        "sourceIds": [
+          "based-parmesan-potatoes"
+        ]
+      },
+      "steps": [
+        {
+          "id": "cut",
+          "instruction": "Нарежь картофель мелкими кубиками.",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ],
+          "safety": []
+        },
+        {
+          "id": "butter",
+          "instruction": "Разогрей в сковороде немного сливочного масла.",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ],
+          "safety": []
+        },
+        {
+          "id": "fry",
+          "instruction": "Добавь картофель и посоли. Жарь на среднем огне около 20 минут, периодически перемешивая.",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ],
+          "safety": []
+        },
+        {
+          "id": "herb",
+          "instruction": "За 3–5 минут до конца приготовления добавь розмарин и перемешай.",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ],
+          "safety": []
+        },
+        {
+          "id": "serve",
+          "instruction": "Сними с огня, переложи на тарелку, посыпь тёртым пармезаном и свежемолотым перцем.",
+          "sourceIds": [
+            "based-parmesan-potatoes"
+          ],
+          "safety": []
+        }
+      ],
+      "safety": []
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Жареный картофель с пармезаном и розмарином",
+      "seoTitle": "Жареный картофель с пармезаном и розмарином",
+      "metaDescription": "Картофель на сливочном масле с ароматным розмарином и пармезаном",
+      "introduction": "Утром, когда я уже устала от мыслей о сложном ужине, вспомнила про этот картофель. Никаких лишних движений, только честный вкус. Я ненавижу возиться с десятком ингредиентов, когда хочется просто поесть.",
+      "narrative": [
+        "Кубики жарятся на среднем огне минут двадцать, а розмарин добавляю за пять минут до конца. Аромат в кухне стоит такой, что соседи наверняка уже чуют. Сыр тает прямо на горячем картофеле, создавая нежный вкус."
+      ],
+      "tips": [
+        "Если розмарина нет, можно взять сушёный, но чуть меньше."
+      ],
+      "conclusion": "Говорят, я слишком простая в еде, но мне так уютно. Приятного аппетита, мои хорошие.",
+      "zenTitle": "Жареный картофель с пармезаном и розмарином",
+      "tags": [
+        "картофель",
+        "гарнир",
+        "пармезан"
+      ]
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "3a0124ac464d899b88363464beef37c051c5e3aa38b75b64d2378c9f0939f192",
+        "kind": "cover",
+        "src": "/images/3a0124ac464d899b88363464beef37c051c5e3aa38b75b64d2378c9f0939f192.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фото: Жареный картофель с пармезаном и розмарином с заголовком",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "653a586cf36075d948447a64fefdd92191437a02847c46b021552536d2c698fd",
+        "kind": "clean",
+        "src": "/images/653a586cf36075d948447a64fefdd92191437a02847c46b021552536d2c698fd.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фотореалистичное изображение блюда: Жареный картофель с пармезаном и розмарином",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {
+    "cookMinutes": {
+      "value": 20,
+      "confirmed": true
+    }
+  }
+}
