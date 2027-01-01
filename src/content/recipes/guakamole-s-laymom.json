@@ -1,0 +1,329 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-urgent-656001359-guacamole",
+  "revision": 3,
+  "slug": "guakamole-s-laymom",
+  "title": "Домашний гуакамоле с лаймом",
+  "description": "Быстрая свежая закуска из авокадо, помидора и лайма",
+  "introduction": "Вчера я снова устроила маленькую революцию на кухне, решив, что вечер пятницы требует чего-то сочного. Никакой суеты, только авокадо и лайм, потому что я обожаю вкус, но ненавижу стоять у плиты часами. Мой муж сказал, что я слишком быстро режу лук, но результат того стоил.",
+  "ingredients": [
+    {
+      "name": "Авокадо сорта Хасс",
+      "quantity": "2 шт."
+    },
+    {
+      "name": "Репчатый лук",
+      "quantity": "1/4 средней луковицы"
+    },
+    {
+      "name": "Помидор",
+      "quantity": "1 небольшой"
+    },
+    {
+      "name": "Кинза",
+      "quantity": "по вкусу"
+    },
+    {
+      "name": "Лайм",
+      "quantity": "1 шт."
+    },
+    {
+      "name": "Соль",
+      "quantity": "по вкусу"
+    },
+    {
+      "name": "Чёрный перец",
+      "quantity": "по вкусу"
+    },
+    {
+      "name": "Кукурузные чипсы (для подачи)",
+      "quantity": "по желанию"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Разрежь авокадо пополам, вынь косточки и переложи мякоть в миску."
+    },
+    {
+      "text": "Разомни мякоть, влей сок лайма, ещё раз перемешай и разомни."
+    },
+    {
+      "text": "Мелко нарежь кинзу, помидор и лук; добавь к авокадо."
+    },
+    {
+      "text": "Посоли, поперчи, хорошо перемешай и подай с кукурузными чипсами."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/f1f4053fe63a1c68221c9a7a403c2283dc0610e9a1fdd705502a30d81b23bafe.webp",
+      "alt": "Домашнее фото: Домашний гуакамоле с лаймом с заголовком",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/29c820fc1bffd8b6512916c7dd88cd18defa78fd6256c6403ddd1544409a2a74.webp",
+      "alt": "Домашнее фотореалистичное изображение блюда: Домашний гуакамоле с лаймом",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2026-12-31T06:00:21.623Z",
+    "updated": "2027-01-01T06:50:31.351Z",
+    "published": "2027-01-01T06:50:31.351Z"
+  },
+  "category": "salads",
+  "status": "published",
+  "demo": false,
+  "tags": [
+    "авокадо",
+    "закуска",
+    "гуакамоле"
+  ],
+  "sources": [
+    {
+      "title": "Yaroslav de la Peña Smirnov, Based Cooking; самостоятельное изложение Блокнотика",
+      "url": "https://github.com/LukeSmithxyz/based.cooking/blob/a3eca801de59267d54e982a7f7a0e8e043a5532e/content/guacamole.md"
+    },
+    {
+      "title": "Based Cooking: исходный рецепт",
+      "url": "https://based.cooking/guacamole/"
+    },
+    {
+      "title": "Unlicense / public domain declaration",
+      "url": "https://unlicense.org/"
+    }
+  ],
+  "approval": {
+    "reviewId": "independent-local-12ff27c726bfb7eee451d12a9df5603b8fa8e131",
+    "revision": 3,
+    "reviewer": "Независимый аудитор Блокнотика",
+    "approvedAt": "2027-01-01T06:50:31.351Z",
+    "contentDigest": "a8dcd24f11ad3b11bc3187b4129d218f65b352475cc6862a60770c966e0f7ab9",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-urgent-656001359-guacamole",
+    "slug": "guakamole-s-laymom",
+    "revision": 3,
+    "createdAt": "2026-12-31T06:00:21.623Z",
+    "category": "salads",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-31T06:00:21.623Z",
+        "evidence": "Сверены точные исходные байты с закреплённым Git blob, SHA256 453d2b9a3ff99c2f8ed321b42ad577657eaa73a9a53d89c80ac41a8e265d6cda. Независимое русское изложение фактов; сведения об источнике af2d4b276e6f12ced754a3d7b1e1ff5358c3fd3db2e2105266b683869b47a11f. Около двух порций; подавать свежим, авокадо быстро темнеет на воздухе. Количество кинзы, соли и перца источник не задаёт. Кукурузные чипсы для подачи, а не в смесь."
+      },
+      "sources": [
+        {
+          "id": "based-guacamole",
+          "title": "Yaroslav de la Peña Smirnov, Based Cooking; самостоятельное изложение Блокнотика",
+          "url": "https://github.com/LukeSmithxyz/based.cooking/blob/a3eca801de59267d54e982a7f7a0e8e043a5532e/content/guacamole.md",
+          "accessedAt": "2026-12-31T06:00:21.623Z"
+        },
+        {
+          "id": "public-recipe",
+          "title": "Based Cooking: исходный рецепт",
+          "url": "https://based.cooking/guacamole/",
+          "accessedAt": "2026-12-31T06:00:21.623Z"
+        },
+        {
+          "id": "source-licence",
+          "title": "Unlicense / public domain declaration",
+          "url": "https://unlicense.org/",
+          "accessedAt": "2026-12-31T06:00:21.623Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "avocado",
+          "name": "Авокадо сорта Хасс",
+          "amount": "2",
+          "unit": "шт.",
+          "sourceIds": [
+            "based-guacamole"
+          ]
+        },
+        {
+          "id": "onion",
+          "name": "Репчатый лук",
+          "amount": "1/4",
+          "unit": "средней луковицы",
+          "sourceIds": [
+            "based-guacamole"
+          ]
+        },
+        {
+          "id": "tomato",
+          "name": "Помидор",
+          "amount": "1",
+          "unit": "небольшой",
+          "sourceIds": [
+            "based-guacamole"
+          ]
+        },
+        {
+          "id": "cilantro",
+          "name": "Кинза",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-guacamole"
+          ]
+        },
+        {
+          "id": "lime",
+          "name": "Лайм",
+          "amount": "1",
+          "unit": "шт.",
+          "sourceIds": [
+            "based-guacamole"
+          ]
+        },
+        {
+          "id": "salt",
+          "name": "Соль",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-guacamole"
+          ]
+        },
+        {
+          "id": "pepper",
+          "name": "Чёрный перец",
+          "amount": "по",
+          "unit": "вкусу",
+          "sourceIds": [
+            "based-guacamole"
+          ]
+        },
+        {
+          "id": "chips",
+          "name": "Кукурузные чипсы (для подачи)",
+          "amount": "по",
+          "unit": "желанию",
+          "sourceIds": [
+            "based-guacamole"
+          ]
+        }
+      ],
+      "servings": {
+        "value": 2,
+        "sourceIds": [
+          "based-guacamole"
+        ]
+      },
+      "steps": [
+        {
+          "id": "avocado",
+          "instruction": "Разрежь авокадо пополам, вынь косточки и переложи мякоть в миску.",
+          "sourceIds": [
+            "based-guacamole"
+          ],
+          "safety": []
+        },
+        {
+          "id": "mash",
+          "instruction": "Разомни мякоть, влей сок лайма, ещё раз перемешай и разомни.",
+          "sourceIds": [
+            "based-guacamole"
+          ],
+          "safety": []
+        },
+        {
+          "id": "mix",
+          "instruction": "Мелко нарежь кинзу, помидор и лук; добавь к авокадо.",
+          "sourceIds": [
+            "based-guacamole"
+          ],
+          "safety": []
+        },
+        {
+          "id": "season",
+          "instruction": "Посоли, поперчи, хорошо перемешай и подай с кукурузными чипсами.",
+          "sourceIds": [
+            "based-guacamole"
+          ],
+          "safety": []
+        }
+      ],
+      "safety": []
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Домашний гуакамоле с лаймом",
+      "seoTitle": "Домашний гуакамоле с лаймом",
+      "metaDescription": "Быстрая свежая закуска из авокадо, помидора и лайма",
+      "introduction": "Вчера я снова устроила маленькую революцию на кухне, решив, что вечер пятницы требует чего-то сочного. Никакой суеты, только авокадо и лайм, потому что я обожаю вкус, но ненавижу стоять у плиты часами. Мой муж сказал, что я слишком быстро режу лук, но результат того стоил.",
+      "narrative": [
+        "Гуакамоле получается идеальным, когда мякоть Хасс только что размята с соком лайма, а кинза ещё пахнет свежестью. Текстура кремовая, но с хрустом мелко нарезанного помидора и четверти луковицы. Это быстро, вкусно и совсем не сложно, если не перестараться с перцем."
+      ],
+      "tips": [
+        "Чтобы авокадо не потемнело, плотно прижмите пищевую плёнку прямо к поверхности пюре перед подачей."
+      ],
+      "conclusion": "Я знаю, что это не самая сложная закуска, но она всегда поднимает настроение. Так что пробуйте, а я пойду допивать чай, пока чипсы не закончились.",
+      "zenTitle": "Домашний гуакамоле с лаймом",
+      "tags": [
+        "авокадо",
+        "закуска",
+        "гуакамоле"
+      ]
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "f1f4053fe63a1c68221c9a7a403c2283dc0610e9a1fdd705502a30d81b23bafe",
+        "kind": "cover",
+        "src": "/images/f1f4053fe63a1c68221c9a7a403c2283dc0610e9a1fdd705502a30d81b23bafe.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фото: Домашний гуакамоле с лаймом с заголовком",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "29c820fc1bffd8b6512916c7dd88cd18defa78fd6256c6403ddd1544409a2a74",
+        "kind": "clean",
+        "src": "/images/29c820fc1bffd8b6512916c7dd88cd18defa78fd6256c6403ddd1544409a2a74.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фотореалистичное изображение блюда: Домашний гуакамоле с лаймом",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {
+    "servings": {
+      "value": 2,
+      "confirmed": true
+    }
+  }
+}
