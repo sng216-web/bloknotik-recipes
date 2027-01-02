@@ -1,0 +1,353 @@
+{
+  "schemaVersion": "1",
+  "id": "bloknotik-urgent-656001359-berry-muffins",
+  "revision": 5,
+  "slug": "yagodnye-maffiny",
+  "title": "Домашние маффины с ягодами",
+  "description": "Нежные маффины со свежими или замороженными ягодами, 15 минут выпечки",
+  "introduction": "После смены дел по горло, и мне не до разносолов. Дома пахнет усталостью, а я мечтаю о чём-то сладком и простом. От одного вида теста хочется скорее поставить маффины выпекаться. Это мой способ быстро снять стресс без лишней возни.",
+  "ingredients": [
+    {
+      "name": "Сливочное масло",
+      "quantity": "125 г"
+    },
+    {
+      "name": "Сахар",
+      "quantity": "125 г"
+    },
+    {
+      "name": "Крупные яйца",
+      "quantity": "2 шт."
+    },
+    {
+      "name": "Мука",
+      "quantity": "2 чашки"
+    },
+    {
+      "name": "Разрыхлитель",
+      "quantity": "1 ч. л. с горкой"
+    },
+    {
+      "name": "Молоко",
+      "quantity": "1/2 чашки"
+    },
+    {
+      "name": "Свежие или замороженные ягоды",
+      "quantity": "1 чашка"
+    },
+    {
+      "name": "Сливочное масло для смазывания форм",
+      "quantity": "немного для формы"
+    },
+    {
+      "name": "Сахарная пудра (для подачи)",
+      "quantity": "по желанию"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Разогрей духовку до 200 °C, смажь формы сливочным маслом."
+    },
+    {
+      "text": "Взбей 125 г масла с сахаром до светлой пышной массы; добавь яйца, хорошо взбивая. Если смесь расслаивается, добавь немного муки из общего количества."
+    },
+    {
+      "text": "Просей муку с разрыхлителем, добавь к масляной смеси вместе с молоком. Аккуратно вмешай ягоды: тесто будет густым."
+    },
+    {
+      "text": "Разложи тесто по формочкам и выпекай около 15 минут, пока верхушки не станут упругими."
+    },
+    {
+      "text": "Дай маффинам немного остыть, вынь из форм. При подаче по желанию посыпь сахарной пудрой."
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/425808635feee3956bbac9f917ec923633ea069f803e2fab62c52bbe19a0941f.webp",
+      "alt": "Домашнее фото: Домашние маффины с ягодами с заголовком",
+      "width": 1920,
+      "height": 1080,
+      "kind": "cover",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    },
+    {
+      "src": "/images/f31e0227e322a526f417b3b59625f73237bfc7a34404466992fe23ae5063a65f.webp",
+      "alt": "Домашнее фотореалистичное изображение блюда: Домашние маффины с ягодами",
+      "width": 1920,
+      "height": 1080,
+      "kind": "clean",
+      "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+      "rights": "generated",
+      "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/"
+    }
+  ],
+  "dates": {
+    "created": "2027-01-01T09:55:16.439Z",
+    "updated": "2027-01-02T09:35:30.408Z",
+    "published": "2027-01-02T09:35:30.408Z"
+  },
+  "category": "desserts",
+  "status": "published",
+  "demo": false,
+  "tags": [
+    "маффины",
+    "ягоды",
+    "выпечка"
+  ],
+  "sources": [
+    {
+      "title": "Wickham family recipes (Hadley и Jeff); самостоятельное изложение и адаптация Блокнотика",
+      "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/muffins-scones/berry-muffins.md"
+    },
+    {
+      "title": "Исходный рецепт",
+      "url": "https://recipes.had.co.nz/muffins-scones/berry-muffins.html"
+    },
+    {
+      "title": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "approval": {
+    "reviewId": "independent-local-a25220fdbedae1a7fa3bc9d3201c5d75111e752e",
+    "revision": 5,
+    "reviewer": "Независимый аудитор Блокнотика",
+    "approvedAt": "2027-01-02T09:35:30.408Z",
+    "contentDigest": "35aadb9d556b47c620980a1c0d927cdb506b2311b644b016a2e9099f937dd3f6",
+    "checks": {
+      "completeness": true,
+      "cookingLogic": true,
+      "foodSafety": true,
+      "originality": true,
+      "facts": true,
+      "mediaRights": true
+    }
+  },
+  "editorial": {
+    "schemaVersion": "2.0.0",
+    "articleId": "bloknotik-urgent-656001359-berry-muffins",
+    "slug": "yagodnye-maffiny",
+    "revision": 5,
+    "createdAt": "2027-01-01T09:55:16.439Z",
+    "category": "desserts",
+    "demo": false,
+    "facts": {
+      "schemaVersion": "2.0.0",
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2027-01-01T09:55:16.439Z",
+        "evidence": "Сверены точные исходные байты с закреплённым Git blob, SHA256 78ae0291e961d3f7b1b6080d8ef4f87716e0d226eb95d8c2f6d6a06312faa2e5. Независимое русское изложение фактов; сведения об источнике 1e0edd46a66d5b680ad89f823b42de870d083810f69ec5c8ad956f1b0d5a8081. Время подготовки, число маффинов и объём каждой формы не заданы. 1 чашка ягод: вариант по половине чашки замороженной малины и черники либо ежевика. Пудра только для подачи, масло для смазывания форм отдельно. Не есть сырое тесто."
+      },
+      "sources": [
+        {
+          "id": "source-berry-muffins",
+          "title": "Wickham family recipes (Hadley и Jeff); самостоятельное изложение и адаптация Блокнотика",
+          "url": "https://github.com/hadley/recipes/blob/a15bc5abc553e636699eec7fd99f937b1f798dc1/recipes/muffins-scones/berry-muffins.md",
+          "accessedAt": "2027-01-01T09:55:16.439Z"
+        },
+        {
+          "id": "public-recipe",
+          "title": "Исходный рецепт",
+          "url": "https://recipes.had.co.nz/muffins-scones/berry-muffins.html",
+          "accessedAt": "2027-01-01T09:55:16.439Z"
+        },
+        {
+          "id": "source-licence",
+          "title": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "accessedAt": "2027-01-01T09:55:16.439Z"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "name": "Сливочное масло",
+          "amount": "125",
+          "unit": "г",
+          "sourceIds": [
+            "source-berry-muffins"
+          ]
+        },
+        {
+          "id": "sugar",
+          "name": "Сахар",
+          "amount": "125",
+          "unit": "г",
+          "sourceIds": [
+            "source-berry-muffins"
+          ]
+        },
+        {
+          "id": "egg",
+          "name": "Крупные яйца",
+          "amount": "2",
+          "unit": "шт.",
+          "sourceIds": [
+            "source-berry-muffins"
+          ]
+        },
+        {
+          "id": "flour",
+          "name": "Мука",
+          "amount": "2",
+          "unit": "чашки",
+          "sourceIds": [
+            "source-berry-muffins"
+          ]
+        },
+        {
+          "id": "powder",
+          "name": "Разрыхлитель",
+          "amount": "1",
+          "unit": "ч. л. с горкой",
+          "sourceIds": [
+            "source-berry-muffins"
+          ]
+        },
+        {
+          "id": "milk",
+          "name": "Молоко",
+          "amount": "1/2",
+          "unit": "чашки",
+          "sourceIds": [
+            "source-berry-muffins"
+          ]
+        },
+        {
+          "id": "berries",
+          "name": "Свежие или замороженные ягоды",
+          "amount": "1",
+          "unit": "чашка",
+          "sourceIds": [
+            "source-berry-muffins"
+          ]
+        },
+        {
+          "id": "grease",
+          "name": "Сливочное масло для смазывания форм",
+          "amount": "немного",
+          "unit": "для формы",
+          "sourceIds": [
+            "source-berry-muffins"
+          ]
+        },
+        {
+          "id": "icing",
+          "name": "Сахарная пудра (для подачи)",
+          "amount": "по",
+          "unit": "желанию",
+          "sourceIds": [
+            "source-berry-muffins"
+          ]
+        }
+      ],
+      "cookMinutes": {
+        "value": 15,
+        "sourceIds": [
+          "source-berry-muffins"
+        ]
+      },
+      "steps": [
+        {
+          "id": "prepare",
+          "instruction": "Разогрей духовку до 200 °C, смажь формы сливочным маслом.",
+          "sourceIds": [
+            "source-berry-muffins"
+          ],
+          "safety": []
+        },
+        {
+          "id": "cream",
+          "instruction": "Взбей 125 г масла с сахаром до светлой пышной массы; добавь яйца, хорошо взбивая. Если смесь расслаивается, добавь немного муки из общего количества.",
+          "sourceIds": [
+            "source-berry-muffins"
+          ],
+          "safety": []
+        },
+        {
+          "id": "fold",
+          "instruction": "Просей муку с разрыхлителем, добавь к масляной смеси вместе с молоком. Аккуратно вмешай ягоды: тесто будет густым.",
+          "sourceIds": [
+            "source-berry-muffins"
+          ],
+          "safety": []
+        },
+        {
+          "id": "bake",
+          "instruction": "Разложи тесто по формочкам и выпекай около 15 минут, пока верхушки не станут упругими.",
+          "sourceIds": [
+            "source-berry-muffins"
+          ],
+          "safety": []
+        },
+        {
+          "id": "finish",
+          "instruction": "Дай маффинам немного остыть, вынь из форм. При подаче по желанию посыпь сахарной пудрой.",
+          "sourceIds": [
+            "source-berry-muffins"
+          ],
+          "safety": []
+        }
+      ],
+      "safety": []
+    },
+    "content": {
+      "schemaVersion": "2.0.0",
+      "h1": "Домашние маффины с ягодами",
+      "seoTitle": "Домашние маффины с ягодами",
+      "metaDescription": "Нежные маффины со свежими или замороженными ягодами, 15 минут выпечки",
+      "introduction": "После смены дел по горло, и мне не до разносолов. Дома пахнет усталостью, а я мечтаю о чём-то сладком и простом. От одного вида теста хочется скорее поставить маффины выпекаться. Это мой способ быстро снять стресс без лишней возни.",
+      "narrative": [
+        "Мне нравится, что тут всё, что есть под рукой. Никаких экзотических ингредиентов, просто масло, сахар, яйца и ягоды. Тесто получается нежным, а выпечка – ароматной. Я люблю, когда процесс не замудрёный, а результат радует. Раз-два и готово, можно пить чай и отдыхать."
+      ],
+      "tips": [
+        "Если ягод мало, можно добавить немного шоколада."
+      ],
+      "conclusion": "Наташка знает, что иногда проще пареной репы. Без танцев с бубном, просто вкусно.",
+      "zenTitle": "Домашние маффины с ягодами",
+      "tags": [
+        "маффины",
+        "ягоды",
+        "выпечка"
+      ]
+    },
+    "media": [
+      {
+        "schemaVersion": "2.0.0",
+        "id": "425808635feee3956bbac9f917ec923633ea069f803e2fab62c52bbe19a0941f",
+        "kind": "cover",
+        "src": "/images/425808635feee3956bbac9f917ec923633ea069f803e2fab62c52bbe19a0941f.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фото: Домашние маффины с ягодами с заголовком",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": true
+      },
+      {
+        "schemaVersion": "2.0.0",
+        "id": "f31e0227e322a526f417b3b59625f73237bfc7a34404466992fe23ae5063a65f",
+        "kind": "clean",
+        "src": "/images/f31e0227e322a526f417b3b59625f73237bfc7a34404466992fe23ae5063a65f.webp",
+        "mimeType": "image/webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Домашнее фотореалистичное изображение блюда: Домашние маффины с ягодами",
+        "rights": "generated",
+        "credit": "Фотореалистичное изображение, созданное ИИ для Блокнотика",
+        "sourceUrl": "https://sng216-web.github.io/bloknotik-recipes/",
+        "hasTextOverlay": false
+      }
+    ]
+  },
+  "details": {
+    "cookMinutes": {
+      "value": 15,
+      "confirmed": true
+    }
+  }
+}
